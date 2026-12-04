@@ -1257,21 +1257,111 @@ code {
 }
 
 .timeline {
+  position: relative;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 22px;
+  padding-left: 36px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 11px;
+  top: 18px;
+  bottom: 18px;
+  width: 2px;
+  border-radius: 2px;
+  background: linear-gradient(
+    180deg,
+    #4285f4 0%,
+    #38bdf8 32%,
+    #818cf8 68%,
+    rgba(148, 163, 184, 0.16) 100%
+  );
 }
 
 .exp-card {
+  position: relative;
   padding: 24px;
   border-radius: var(--radius-md);
   background: var(--surface);
   border: 1px solid var(--border);
-  transition: border-color 0.2s ease;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.exp-card::before {
+  content: '';
+  position: absolute;
+  left: -31px;
+  top: 28px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #0b1120;
+  border: 2.5px solid #38bdf8;
+  box-shadow:
+    0 0 0 4px rgba(7, 11, 20, 0.95),
+    0 0 14px rgba(56, 189, 248, 0.45);
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.exp-card::after {
+  content: '';
+  position: absolute;
+  left: -17px;
+  top: 34px;
+  width: 17px;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.55), rgba(56, 189, 248, 0.08));
+}
+
+.exp-card-current {
+  border-color: rgba(66, 133, 244, 0.36);
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.92), rgba(30, 58, 138, 0.16));
+}
+
+.exp-card-current::before {
+  background: #34d399;
+  border-color: #60a5fa;
+  box-shadow:
+    0 0 0 4px rgba(7, 11, 20, 0.95),
+    0 0 0 8px rgba(52, 211, 153, 0.18),
+    0 0 18px rgba(66, 133, 244, 0.65);
+  animation: timelineNodePulse 2.8s ease-in-out infinite;
 }
 
 .exp-card:hover {
   border-color: var(--border-strong);
+  transform: translateX(3px);
+  box-shadow: 0 12px 32px rgba(2, 6, 23, 0.45);
+}
+
+.exp-card:hover::before {
+  transform: scale(1.18);
+  background: #38bdf8;
+}
+
+.exp-company-logo {
+  display: block;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+@keyframes timelineNodePulse {
+  0%, 100% {
+    box-shadow:
+      0 0 0 4px rgba(7, 11, 20, 0.95),
+      0 0 0 7px rgba(52, 211, 153, 0.22),
+      0 0 16px rgba(66, 133, 244, 0.6);
+  }
+  50% {
+    box-shadow:
+      0 0 0 4px rgba(7, 11, 20, 0.95),
+      0 0 0 11px rgba(52, 211, 153, 0.04),
+      0 0 22px rgba(56, 189, 248, 0.78);
+  }
 }
 
 .exp-header {
@@ -1435,14 +1525,89 @@ code {
   margin-top: 28px;
 }
 
-.edu-cards,
+.edu-cards {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-left: 32px;
+}
+
+.edu-cards::before {
+  content: '';
+  position: absolute;
+  left: 9px;
+  top: 16px;
+  bottom: 16px;
+  width: 2px;
+  border-radius: 2px;
+  background: linear-gradient(
+    180deg,
+    #34d399 0%,
+    #38bdf8 55%,
+    rgba(148, 163, 184, 0.16) 100%
+  );
+}
+
 .cert-cards {
   display: flex;
   flex-direction: column;
   gap: 12px;
 }
 
-.edu-card,
+.edu-card {
+  position: relative;
+  padding: 18px 20px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.edu-card::before {
+  content: '';
+  position: absolute;
+  left: -28px;
+  top: 22px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #0b1120;
+  border: 2.5px solid #34d399;
+  box-shadow:
+    0 0 0 4px rgba(7, 11, 20, 0.95),
+    0 0 12px rgba(52, 211, 153, 0.45);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.edu-card:first-child::before {
+  background: #34d399;
+  box-shadow:
+    0 0 0 4px rgba(7, 11, 20, 0.95),
+    0 0 16px rgba(52, 211, 153, 0.65);
+}
+
+.edu-card::after {
+  content: '';
+  position: absolute;
+  left: -16px;
+  top: 27px;
+  width: 16px;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(52, 211, 153, 0.55), rgba(52, 211, 153, 0.08));
+}
+
+.edu-card:hover {
+  border-color: rgba(52, 211, 153, 0.42);
+  transform: translateX(3px);
+  box-shadow: 0 10px 26px rgba(2, 6, 23, 0.4);
+}
+
+.edu-card:hover::before {
+  transform: scale(1.18);
+  background: #34d399;
+}
+
 .cert-card {
   padding: 18px 20px;
   border-radius: var(--radius-md);

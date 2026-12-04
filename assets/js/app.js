@@ -76,12 +76,22 @@ function renderExperience(filter = 'all') {
   const fragment = document.createDocumentFragment();
 
   items.forEach((item) => {
-    const card = el('article', 'exp-card');
+    const isGoogle = item.company === 'Google';
+    const card = el('article', isGoogle ? 'exp-card exp-card-current' : 'exp-card');
 
     const header = el('div', 'exp-header');
     const left = el('div');
 
     const companyRow = el('div', 'exp-company-row');
+    if (isGoogle) {
+      const gLogo = document.createElement('img');
+      gLogo.src = './assets/images/logo_google_g.svg';
+      gLogo.alt = 'Google';
+      gLogo.className = 'exp-company-logo';
+      gLogo.width = 22;
+      gLogo.height = 22;
+      companyRow.appendChild(gLogo);
+    }
     companyRow.appendChild(el('h3', 'exp-company', item.company));
     if (item.badge) {
       companyRow.appendChild(el('span', 'exp-badge', item.badge));
