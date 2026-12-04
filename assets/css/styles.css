@@ -25,7 +25,7 @@
   --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.45);
   --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-mono: "SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  --max-width: 1160px;
+  --max-width: 1240px;
   --header-h: 68px;
 }
 
@@ -476,8 +476,8 @@ main,
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 14px;
-  padding-bottom: 24px;
+  gap: 16px;
+  padding-bottom: 16px;
   --tilt-x: 0deg;
   --tilt-y: 0deg;
   --sheen-x: 50%;
@@ -645,28 +645,36 @@ main,
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 2px;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: rgba(15, 23, 42, 0.78);
+  justify-content: center;
+  gap: 5px;
+  min-width: 256px;
+  padding: 10px 22px;
+  border-radius: 16px;
+  background: rgba(15, 23, 42, 0.82);
   border: 1px solid var(--border);
-  backdrop-filter: blur(8px);
+  backdrop-filter: blur(10px);
+  text-align: center;
 }
 
 .hero-portrait-name {
-  font-size: 0.86rem;
+  font-size: 0.94rem;
   font-weight: 700;
+  line-height: 1.25;
   color: var(--text);
   letter-spacing: -0.01em;
+  white-space: nowrap;
 }
 
 .hero-portrait-sub {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  justify-content: center;
+  gap: 6px;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.74rem;
+  line-height: 1.3;
   color: var(--text-muted);
+  white-space: nowrap;
 }
 
 @media (max-width: 960px) {
@@ -793,12 +801,18 @@ main,
 .hero-metrics {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 14px;
+  gap: 16px;
+  width: 100%;
   max-width: 100%;
 }
 
 .metric-card {
-  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  min-width: 0;
+  padding: 16px 20px;
   border-radius: var(--radius-md);
   background: rgba(15, 23, 42, 0.72);
   border: 1px solid var(--border);
@@ -823,17 +837,17 @@ main,
 .metric-value {
   display: block;
   font-family: var(--font-mono);
-  font-size: 1.35rem;
+  font-size: 1.24rem;
   font-weight: 700;
+  line-height: 1.25;
   color: var(--text);
-  margin-bottom: 2px;
 }
 
 .metric-value-with-logo {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  font-size: 1.22rem;
+  gap: 9px;
+  font-size: clamp(1.04rem, 1.3vw, 1.2rem);
   white-space: nowrap;
 }
 
@@ -847,7 +861,9 @@ main,
 .metric-label {
   display: block;
   font-size: 0.78rem;
+  line-height: 1.35;
   color: var(--text-muted);
+  white-space: nowrap;
 }
 
 /* ==========================================================================
@@ -2091,6 +2107,12 @@ main,
    Responsive Breakpoints
    ========================================================================== */
 
+@media (max-width: 1140px) {
+  .hero-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 980px) {
   .project-featured,
   .edu-layout {
@@ -2098,10 +2120,6 @@ main,
   }
 
   .skills-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .hero-metrics {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
