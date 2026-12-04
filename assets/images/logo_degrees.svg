@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="University Degrees">
+  <defs>
+    <linearGradient id="degGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#degGrad)" d="M24 8L4 18.5 24 29l16.5-8.65V32h3.5V18.5L24 8z"/>
+  <path fill="none" stroke="url(#degGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M12.5 24.8v9.4c0 3.2 5.15 5.8 11.5 5.8s11.5-2.6 11.5-5.8v-9.4"/>
+</svg>

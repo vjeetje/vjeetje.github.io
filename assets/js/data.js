@@ -1,7 +1,7 @@
 export const EXPERIENCE = [
   {
     company: 'Google',
-    badge: 'Current · 5 yrs',
+    badge: 'Current · 5 years',
     role: 'Senior Software Engineer (Nov 2026 – Present) · Software Engineer (Jan 2022 – Nov 2026)',
     dates: 'Jan 2022 – Present',
     location: '🇬🇧 London, United Kingdom',
