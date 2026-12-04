@@ -794,7 +794,7 @@ main,
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 14px;
-  max-width: 900px;
+  max-width: 100%;
 }
 
 .metric-card {
@@ -827,7 +827,9 @@ main,
 .metric-value-with-logo {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
+  gap: 8px;
+  font-size: 1.22rem;
+  white-space: nowrap;
 }
 
 .metric-logo {
