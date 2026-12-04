@@ -1,5 +1,5 @@
 import { CERTIFICATIONS, COMMANDS, EDUCATION, EXPERIENCE, SKILL_GROUPS } from './data.js';
-import { initHeroCanvas, initSavageRadarCanvas } from './hero-canvas.js';
+import { initHeroCanvas } from './hero-canvas.js';
 
 /**
  * Helper to create an element with className and textContent safely (zero innerHTML).
@@ -11,29 +11,31 @@ function el(tag, className, text) {
   return node;
 }
 
-function initGallery() {
-  const mainImg = document.getElementById('strata-main-img');
-  const captionEl = document.getElementById('strata-caption');
-  const thumbs = document.querySelectorAll('.thumb-btn');
-  if (!mainImg || !captionEl || !thumbs.length) return;
+function initGalleries() {
+  document.querySelectorAll('.project-media[data-gallery]').forEach((gallery) => {
+    const mainImg = gallery.querySelector('.gallery-main-img');
+    const captionEl = gallery.querySelector('.gallery-caption-text');
+    const thumbs = gallery.querySelectorAll('.thumb-btn');
+    if (!mainImg || !captionEl || !thumbs.length) return;
 
-  thumbs.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const src = btn.getAttribute('data-src');
-      const alt = btn.getAttribute('data-alt');
-      const caption = btn.getAttribute('data-caption');
-      if (!src) return;
+    thumbs.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const src = btn.getAttribute('data-src');
+        const alt = btn.getAttribute('data-alt');
+        const caption = btn.getAttribute('data-caption');
+        if (!src) return;
 
-      thumbs.forEach((t) => {
-        t.classList.remove('active');
-        t.setAttribute('aria-selected', 'false');
+        thumbs.forEach((t) => {
+          t.classList.remove('active');
+          t.setAttribute('aria-selected', 'false');
+        });
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+
+        mainImg.setAttribute('src', src);
+        if (alt) mainImg.setAttribute('alt', alt);
+        if (caption) captionEl.textContent = caption;
       });
-      btn.classList.add('active');
-      btn.setAttribute('aria-selected', 'true');
-
-      mainImg.setAttribute('src', src);
-      if (alt) mainImg.setAttribute('alt', alt);
-      if (caption) captionEl.textContent = caption;
     });
   });
 }
@@ -395,8 +397,7 @@ function init() {
   }
 
   initHeroCanvas(document.getElementById('hero-canvas'));
-  initSavageRadarCanvas(document.getElementById('savage-radar-canvas'));
-  initGallery();
+  initGalleries();
   initProjectTabs();
   initExperienceFilters();
   initSkillFilters();

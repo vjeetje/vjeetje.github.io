@@ -883,6 +883,10 @@ code {
   gap: 24px;
 }
 
+.secondary-projects-grid.secondary-single {
+  grid-template-columns: 1fr;
+}
+
 .mini-project-card {
   display: flex;
   flex-direction: column;

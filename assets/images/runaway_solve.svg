@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d1a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <pattern id="gridbg" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(148,163,184,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <rect width="960" height="600" fill="url(#gridbg)"/>
+
+  <text x="48" y="54" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" letter-spacing="1.5">STAGE 3 // PUZZLEPOSTPROCESSOR.JAVA · LEVELS 1 → 513</text>
+  <text x="48" y="88" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="28" font-weight="800">Zero-Backtracking Extraction &amp; Automated Progression</text>
+  <text x="48" y="116" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">Walks greedily Right or Down in O(dx + dy) time, then automatically submits to Hacker.org through Level 513.</text>
+
+  <!-- Pipeline Evolution Cards -->
+  <g transform="translate(48, 152)">
+    <!-- Step 1 -->
+    <rect x="0" y="0" width="268" height="176" rx="12" fill="rgba(15,23,42,0.85)" stroke="rgba(56,189,248,0.35)" stroke-width="1.5"/>
+    <text x="20" y="32" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="700">ITERATION 1 · CORE PIPELINE</text>
+    <text x="20" y="60" fill="#f8fafc" font-family="-apple-system, sans-serif" font-size="18" font-weight="700">Regex Parser &amp; Preprocessor</text>
+    <text x="20" y="88" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="13">• Spring Boot + Jsoup HTML fetcher</text>
+    <text x="20" y="110" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="13">• Jasypt encrypted credentials</text>
+    <text x="20" y="132" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="13">• Java 8 Streams &amp; immutables</text>
+    <text x="20" y="154" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="13">• Unit + live profile integration tests</text>
+
+    <!-- Arrow 1 -->
+    <polygon points="278,80 296,88 278,96" fill="#38bdf8"/>
+
+    <!-- Step 2 -->
+    <rect x="306" y="0" width="268" height="176" rx="12" fill="rgba(15,23,42,0.85)" stroke="rgba(129,140,248,0.45)" stroke-width="1.5"/>
+    <text x="326" y="32" fill="#a5b4fc" font-family="ui-monospace, monospace" font-size="12" font-weight="700">ITERATION 2 · ALGORITHM</text>
+    <text x="326" y="60" fill="#f8fafc" font-family="-apple-system, sans-serif" font-size="18" font-weight="700">Sub-Board Folding</text>
+    <text x="326" y="88" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="13">• PuzzleIterator sweeps Manhattan</text>
+    <text x="326" y="106" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="13">  shells [minMoves..maxMoves]</text>
+    <text x="326" y="128" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="13">• Early abort if any periodic anchor</text>
+    <text x="326" y="146" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="13">  (k·dx, k·dy) lands on a mine</text>
+
+    <!-- Arrow 2 -->
+    <polygon points="584,80 602,88 584,96" fill="#34d399"/>
+
+    <!-- Step 3 -->
+    <rect x="612" y="0" width="252" height="176" rx="12" fill="rgba(15,23,42,0.85)" stroke="rgba(52,211,153,0.5)" stroke-width="1.5"/>
+    <text x="632" y="32" fill="#34d399" font-family="ui-monospace, monospace" font-size="12" font-weight="700">ITERATION 3 · SCALE TO 513</text>
+    <text x="632" y="60" fill="#f8fafc" font-family="-apple-system, sans-serif" font-size="18" font-weight="700">Edge-Case Hardening</text>
+    <text x="632" y="88" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="13">• Fixed parser &amp; bounds for</text>
+    <text x="632" y="106" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="13">  large boards (&gt; Level 100)</text>
+    <text x="632" y="128" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="13">• Handled Levels 510–513 where</text>
+    <text x="632" y="146" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="13">  server omits next puzzle HTML</text>
+  </g>
+
+  <!-- Terminal Output Mockup -->
+  <g transform="translate(48, 360)">
+    <rect width="864" height="196" rx="12" fill="#050914" stroke="rgba(148,163,184,0.28)" stroke-width="1.5"/>
+    <circle cx="22" cy="20" r="5" fill="#f87171"/>
+    <circle cx="40" cy="20" r="5" fill="#fbbf24"/>
+    <circle cx="58" cy="20" r="5" fill="#34d399"/>
+    <text x="82" y="24" fill="#64748b" font-family="ui-monospace, monospace" font-size="12">ChallengeSolver — Hacker.org Runaway Robot (Spring Boot + AOP Timing)</text>
+    <line x1="0" y1="36" x2="864" y2="36" stroke="rgba(148,163,184,0.16)"/>
+
+    <text x="22" y="66" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="13">[Level   1] board=4x4     moves=[2..3]   pruned=62%  path="RRD"               (1 ms)</text>
+    <text x="22" y="92" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="13">[Level 101] board=74x74   moves=[14..18] pruned=81%  path="RRDRDDRRRDRD..."   (14 ms)</text>
+    <text x="22" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="13">[Level 510] board=200x200 moves=[24..28] pruned=89%  stacked=8 tiles → SOLVED (42 ms)</text>
+    <text x="22" y="144" fill="#34d399" font-family="ui-monospace, monospace" font-size="13" font-weight="700">[Level 513] FINAL LEVEL SOLVED · Repeating instruction loop verified &amp; submitted ✓</text>
+    <text x="22" y="174" fill="#64748b" font-family="ui-monospace, monospace" font-size="12">Complexity: O(maxMoves² · W · H) polynomial sub-board folding vs. O(2^maxMoves) naive search</text>
+  </g>
+</svg>

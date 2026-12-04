@@ -7,9 +7,9 @@
        for X-Frame-Options or CSP frame-ancestors; strict client-side CSP is enforced below. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="description" content="Xavier Rasschaert — Senior Software Engineer at Google in London. Distributed systems, monetization platforms, data privacy, and real-time WebGL2 graphics.">
-  <meta property="og:title" content="Xavier Rasschaert — Senior Software Engineer">
-  <meta property="og:description" content="Senior Software Engineer at Google (London). Explore interactive 3D WebGL2 projects including STRATA // LONDON and Savage DRX.">
+  <meta name="description" content="Xavier Rasschaert — Senior Software Engineer at Google in London. Play Developer Monetization, Google Play Console, Play User Choice Billing, Data Privacy, and Java distributed systems.">
+  <meta property="og:title" content="Xavier Rasschaert — Senior Software Engineer at Google">
+  <meta property="og:description" content="Senior Software Engineer for Play Developer Monetization at Google (London). 10+ years across monetization platforms, enterprise data privacy, and distributed Java systems.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://vjeetje.github.io/">
   <title>Xavier Rasschaert — Senior Software Engineer</title>
@@ -25,7 +25,7 @@
         <span class="brand-mark" aria-hidden="true">XR</span>
         <span class="brand-text">
           <span class="brand-name">Xavier Rasschaert</span>
-          <span class="brand-role">Senior Software Engineer</span>
+          <span class="brand-role">Senior Software Engineer · Google</span>
         </span>
       </a>
 
@@ -77,45 +77,51 @@
         </div>
 
         <h1 class="hero-title">
-          Building <span class="text-gradient">high-scale systems</span>,<br>
-          privacy platforms &amp; <span class="text-gradient-alt">real-time 3D worlds</span>.
+          Senior Software Engineer driving<br>
+          <span class="text-gradient">Play Developer Monetization</span> &amp;<br>
+          <span class="text-gradient-alt">enterprise data privacy</span>.
         </h1>
 
         <p class="hero-subtitle">
-          Senior Software Engineer with <strong>10+ years of experience</strong> across planetary-scale monetization
-          (Google Play User Choice Billing), enterprise data privacy (Collibra, Privitar), and low-level WebGL2 graphics.
-          Hold dual Master's degrees in Computer Science &amp; Artificial Intelligence.
+          Driven Senior Java Software Engineer at <strong>Google</strong> in London with <strong>10+ years of experience</strong>
+          across developer monetization and data privacy. Core contributor to <strong>Google Play Console</strong> and
+          <strong>Play User Choice Billing</strong>, enabling Android app developers to offer alternative payment systems
+          alongside Google Play Billing. Previously Team Lead at <strong>Privitar (Informatica)</strong> and Software Engineer
+          at <strong>Collibra</strong>, backed by dual Master's degrees in Computer Science &amp; Artificial Intelligence from KU Leuven.
         </p>
 
         <div class="hero-cta-row">
-          <a href="#projects" class="btn btn-primary btn-lg">
-            Explore Interactive Projects
+          <a href="#experience" class="btn btn-primary btn-lg">
+            View Engineering History
             <span class="btn-arrow" aria-hidden="true">→</span>
           </a>
-          <a href="https://github.com/vjeetje" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
-            GitHub (@vjeetje)
+          <a href="#projects" class="btn btn-secondary btn-lg">
+            Explore Projects
           </a>
           <a href="https://www.linkedin.com/in/xrasschaert/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">
             LinkedIn Profile
+          </a>
+          <a href="https://github.com/vjeetje" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">
+            GitHub (@vjeetje)
           </a>
         </div>
 
         <div class="hero-metrics" aria-label="Career Highlights">
           <div class="metric-card">
             <span class="metric-value">10+ yrs</span>
-            <span class="metric-label">Production Engineering</span>
+            <span class="metric-label">Senior Java &amp; Systems</span>
           </div>
           <div class="metric-card">
             <span class="metric-value">5 yrs</span>
             <span class="metric-label">Google Play Monetization</span>
           </div>
           <div class="metric-card">
-            <span class="metric-value">4 Degrees</span>
-            <span class="metric-label">2× MSc (AI/CS) · 2× BSc</span>
+            <span class="metric-value">Play Console</span>
+            <span class="metric-label">User Choice Billing</span>
           </div>
           <div class="metric-card">
-            <span class="metric-value">60 FPS</span>
-            <span class="metric-label">Real-Time WebGL2 Systems</span>
+            <span class="metric-value">4 Degrees</span>
+            <span class="metric-label">2× MSc (CS/AI) · 2× BSc</span>
           </div>
         </div>
       </div>
@@ -125,28 +131,27 @@
     <section id="projects" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-eyebrow">01 // Featured Engineering Projects</span>
-          <h2 class="section-title">Interactive Systems &amp; Live Demos</h2>
+          <span class="section-eyebrow">01 // Featured Projects</span>
+          <h2 class="section-title">Open-Source &amp; Interactive Projects</h2>
           <p class="section-desc">
-            Every project below is fully open-source on GitHub and engineered to run directly in your browser.
-            Launch the live demos to inspect the WebGL2 pipelines, real-time telemetry, and architecture firsthand.
+            A selection of personal engineering projects hosted on GitHub — spanning live London transit visualization,
+            browser-based game porting, and algorithmic puzzle solving in Java.
           </p>
         </div>
 
         <!-- PROJECT 1: STRATA // LONDON -->
         <article class="project-featured reveal" id="project-strata">
-          <div class="project-media">
+          <div class="project-media" data-gallery="strata">
             <div class="gallery-stage">
               <img
-                id="strata-main-img"
                 src="./assets/images/hero_tower_bridge.png"
                 alt="STRATA // LONDON — Tower Bridge at golden hour with live TfL trains and Thames Clippers"
                 class="gallery-main-img"
                 loading="eager"
               >
               <div class="gallery-caption-bar">
-                <span id="strata-caption" class="gallery-caption-text">Tower Bridge · Golden Hour with live TfL rail, Thames Clippers &amp; 260k OSM buildings</span>
-                <span class="live-badge">WEBGL2 · 60 FPS</span>
+                <span class="gallery-caption-text">Tower Bridge · Golden Hour with live TfL rail, Thames Clippers &amp; 260k OSM buildings</span>
+                <span class="live-badge">LIVE 3D DEMO</span>
               </div>
             </div>
             <div class="gallery-thumbs" role="tablist" aria-label="STRATA London Screenshots">
@@ -181,7 +186,7 @@
                 aria-selected="false"
                 data-src="./assets/images/canary_wharf.png"
                 data-alt="STRATA // LONDON — Canary Wharf Docklands skyline and DLR"
-                data-caption="Canary Wharf · 16×8 spatial tile LOD instancing, DLR trains &amp; tidal Thames Gerstner wakes"
+                data-caption="Canary Wharf · 16×8 spatial tile LOD instancing, DLR trains &amp; tidal Thames wakes"
               >
                 <img src="./assets/images/canary_wharf.png" alt="Canary Wharf thumbnail" loading="lazy">
                 <span>Canary Wharf</span>
@@ -199,7 +204,7 @@
               A real-time 3D digital twin covering <strong>925 km² of Greater London</strong> (Heathrow to the Thames Barrier),
               fusing 8 live open-data feeds — TfL Tube, DLR &amp; Elizabeth line trains across 13 lines and 392 stations,
               Thames Clippers, ADS-B aircraft, JamCams, weather, and UK Environment Agency tidal gauges — over
-              <strong>260,000 OpenStreetMap buildings</strong> at 60 FPS.
+              <strong>260,000 OpenStreetMap buildings</strong>.
             </p>
 
             <div class="project-stats-grid">
@@ -224,7 +229,7 @@
             <div class="project-tabs" data-tab-group="strata">
               <div class="tab-bar" role="tablist" aria-label="STRATA engineering details">
                 <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="strata-arch">Architecture</button>
-                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="strata-perf">Graphics &amp; Perf</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="strata-perf">Rendering &amp; Perf</button>
                 <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="strata-resilience">Resilience</button>
               </div>
               <div class="tab-panels">
@@ -235,8 +240,8 @@
                 </div>
                 <div class="tab-panel" id="strata-perf">
                   16×8 spatial tiles × 2 LOD tiers of <code>InstancedMesh</code> stay opaque (hardware early-Z) and only flip
-                  to transparent during the X-Ray peel. CPU computes float64 origin-relative Mercator offsets so the GLSL
-                  shader avoids float32 jitter across 44 km without per-pixel <code>log</code>/<code>tan</code>.
+                  to transparent during the X-Ray peel. CPU computes float64 origin-relative Mercator offsets so the shader
+                  avoids float32 jitter across 44 km.
                 </div>
                 <div class="tab-panel" id="strata-resilience">
                   4-provider ADS-B failover cascade, 3-gauge Thames tide failover, per-provider 429 backoff, zero-GC
@@ -248,8 +253,7 @@
             <div class="tech-tags">
               <span class="tag">TypeScript</span>
               <span class="tag">React 18</span>
-              <span class="tag">Three.js / WebGL2</span>
-              <span class="tag">GLSL Shaders</span>
+              <span class="tag">Three.js</span>
               <span class="tag">Python BFF / SSE</span>
               <span class="tag">TfL Unified API</span>
               <span class="tag">OpenStreetMap</span>
@@ -270,92 +274,123 @@
         </article>
 
         <!-- PROJECT 2: SAVAGE DRX -->
-        <article class="project-featured project-featured-alt reveal" id="project-savage">
-          <div class="project-media">
-            <div class="savage-preview-stage">
-              <canvas id="savage-radar-canvas" class="savage-radar-canvas" aria-label="Interactive Savage DRX WebGL2 tactical radar visualization"></canvas>
-              <div class="savage-preview-overlay">
-                <div class="savage-hud-top">
-                  <span class="savage-tag">SILVERBACK-STYLE WEBGL2 ENGINE</span>
-                  <span class="live-badge live-badge-amber">PLAYABLE IN BROWSER</span>
-                </div>
-                <div class="savage-hud-bottom">
-                  <div class="savage-telemetry">
-                    <span>4-PASS PBR PIPELINE</span>
-                    <span>2048² PCF SHADOWS</span>
-                    <span>HDR BLOOM + ACES</span>
-                    <span>ZERO DEPENDENCIES</span>
-                  </div>
-                  <p class="savage-preview-hint">Move cursor over tactical radar to scan Newerth battlefield</p>
-                </div>
+        <article class="project-featured reveal" id="project-savage">
+          <div class="project-media" data-gallery="savage">
+            <div class="gallery-stage">
+              <img
+                src="./assets/images/savage_battlefield.png"
+                alt="Savage DRX — 3rd-person battlefield combat on Eden2 with 3D Nomad model, pine trees, and Stronghold"
+                class="gallery-main-img"
+                loading="lazy"
+              >
+              <div class="gallery-caption-bar">
+                <span class="gallery-caption-text">Eden2 Battlefield · 3rd-person Nomad model, 3D pine/birch foliage, Stronghold &amp; Gothic HUD</span>
+                <span class="live-badge live-badge-amber">PLAYABLE IN BROWSER</span>
               </div>
+            </div>
+            <div class="gallery-thumbs" role="tablist" aria-label="Savage DRX Screenshots">
+              <button
+                type="button"
+                class="thumb-btn active"
+                role="tab"
+                aria-selected="true"
+                data-src="./assets/images/savage_battlefield.png"
+                data-alt="Savage DRX — 3rd-person battlefield combat on Eden2 with 3D Nomad model, pine trees, and Stronghold"
+                data-caption="Eden2 Battlefield · 3rd-person Nomad model, 3D pine/birch foliage, Stronghold &amp; Gothic HUD"
+              >
+                <img src="./assets/images/savage_battlefield.png" alt="Savage DRX Battlefield thumbnail" loading="lazy">
+                <span>3P Battlefield</span>
+              </button>
+              <button
+                type="button"
+                class="thumb-btn"
+                role="tab"
+                aria-selected="false"
+                data-src="./assets/images/savage_commander.png"
+                data-alt="Savage DRX — Overhead RTS Commander mode with base construction, unit orders, and Gold/Redstone economy"
+                data-caption="RTS Commander · Overhead base building, workforce economy, tactical powers &amp; tech tree"
+              >
+                <img src="./assets/images/savage_commander.png" alt="Savage DRX RTS Commander thumbnail" loading="lazy">
+                <span>RTS Commander</span>
+              </button>
+              <button
+                type="button"
+                class="thumb-btn"
+                role="tab"
+                aria-selected="false"
+                data-src="./assets/images/savage_menu.png"
+                data-alt="Savage DRX — Main Menu and Faction Selection Lobby with Eden2 radar and server browser"
+                data-caption="Main Menu &amp; Lobby · Legion of Man vs Beast Horde, Skirmish/Duel modes &amp; DRX server list"
+              >
+                <img src="./assets/images/savage_menu.png" alt="Savage DRX Main Menu thumbnail" loading="lazy">
+                <span>Main Menu</span>
+              </button>
             </div>
           </div>
 
           <div class="project-body">
             <div class="project-meta-row">
               <span class="project-number">PROJECT 02</span>
-              <span class="project-category">WebGL2 Game Engine · Real-Time Strategy Shooter Port</span>
+              <span class="project-category">Browser Game Port · Real-Time Strategy Shooter</span>
             </div>
-            <h3 class="project-title">Savage DRX — WebGL2 Source Port</h3>
+            <h3 class="project-title">Savage DRX — Browser Source Port</h3>
             <p class="project-summary">
-              A standalone, zero-dependency <strong>Real-Time Strategy Shooter (RTSS)</strong> engine modeled after S2 Games'
-              <em>Savage: The Battle for Newerth</em>, <em>Savage XR</em>, and <em>Savage DRX</em>. Combines an authentic
-              3rd-person melee / 1st-person ranged action engine with a full overhead RTS Commander view, procedural
-              256×256 PBR texture arrays, WebAudio synthesis, and a client-side binary <code>.s2z</code> / <code>SMDL</code> asset importer.
+              A standalone, zero-dependency <strong>Real-Time Strategy Shooter (RTSS)</strong> port modeled after S2 Games'
+              <em>Savage: The Battle for Newerth</em>, <em>Savage XR</em>, and <em>Savage DRX</em>. Combines 3rd-person
+              melee and 1st-person ranged combat with a full overhead RTS Commander view, complete with 80+ 3D models,
+              multi-map terrain, WebAudio SFX/soundtrack, and a client-side <code>.s2z</code> / <code>SMDL</code> archive loader.
             </p>
 
             <div class="project-stats-grid">
               <div class="stat-pill">
-                <span class="stat-num">0 Deps</span>
-                <span class="stat-lbl">Pure ES Modules + WebGL2</span>
+                <span class="stat-num">80+ Models</span>
+                <span class="stat-lbl">270 Objects · 57 GUI Assets</span>
               </div>
               <div class="stat-pill">
-                <span class="stat-num">4-Pass</span>
-                <span class="stat-lbl">Shadow, PBR, Bloom, ACES</span>
+                <span class="stat-num">0 Deps</span>
+                <span class="stat-lbl">Pure ES Modules + WebGL2</span>
               </div>
               <div class="stat-pill">
                 <span class="stat-num">RTSS</span>
                 <span class="stat-lbl">FPS/Melee + RTS Commander</span>
               </div>
               <div class="stat-pill">
-                <span class="stat-num">In-Memory</span>
-                <span class="stat-lbl">.s2z / SMDL / .tga Parser</span>
+                <span class="stat-num">160+ SFX</span>
+                <span class="stat-lbl">WebAudio + 5-Track OST</span>
               </div>
             </div>
 
             <div class="project-tabs" data-tab-group="savage">
               <div class="tab-bar" role="tablist" aria-label="Savage DRX engineering details">
-                <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="savage-gfx">4-Pass Renderer</button>
-                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="savage-assets">Binary Importer</button>
-                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="savage-gameplay">Gameplay &amp; Net</button>
+                <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="savage-gfx">3D Engine &amp; Assets</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="savage-gameplay">RTSS Gameplay</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="savage-net">Servers &amp; Bridge</button>
               </div>
               <div class="tab-panels">
                 <div class="tab-panel active" id="savage-gfx">
-                  Custom hand-written WebGL2 renderer with 2048×2048 Percentage-Closer Filtered (PCF) directional shadows,
-                  procedural 256×256 PBR albedo + tangent-space normal texture arrays, glowing 3-hit melee blade trails,
-                  and post-process HDR Bloom with ACES filmic tone mapping.
-                </div>
-                <div class="tab-panel" id="savage-assets">
-                  OpenMW / ioquake3 style architecture: runs out of the box with procedural Newerth HD rigs, or parses
-                  official Silverback <code>.s2z</code> ZIP archives, <code>SMDL</code> <code>.model</code> meshes,
-                  <code>.clip</code> animations, and <code>.tga</code> textures directly in browser memory with zero server uploads.
+                  4-pass WebGL2 pipeline with 2048×2048 PCF shadows, PBR texture arrays, HDR bloom, and ACES tone mapping.
+                  Loads binary <code>models.bin</code>, <code>anims.bin</code>, terrain splat atlases, and also supports
+                  in-memory loading of local Silverback <code>.s2z</code> / <code>SMDL</code> archives.
                 </div>
                 <div class="tab-panel" id="savage-gameplay">
                   Seamless switching between Field Warrior (3rd-person melee block/pounce/interrupt + 1st-person ranged
-                  with sniper scope) and RTS Commander (Gold/Redstone economy, 6 tech structures, Tier I–III upgrades),
-                  plus a hardened local Python WebSocket multiplayer bridge.
+                  with scope zoom) and RTS Commander (Gold/Redstone economy, 6 tech structures, Tier I–III upgrades,
+                  and AI warhosts across Eden2, Crossroads, Skirmish, and Duel arenas).
+                </div>
+                <div class="tab-panel" id="savage-net">
+                  Includes a hardened local Python WebSocket-to-UDP bridge (<code>server.py</code>) for joining live
+                  Savage DRX UDP servers. On static GitHub Pages, Skirmish, Duel, and Sandbox run directly in-browser
+                  and the Server Browser displays a live-refreshed snapshot of online DRX servers.
                 </div>
               </div>
             </div>
 
             <div class="tech-tags">
-              <span class="tag">WebGL2 / GLSL</span>
               <span class="tag">JavaScript (ES Modules)</span>
+              <span class="tag">WebGL2</span>
               <span class="tag">WebAudio API</span>
-              <span class="tag">Binary Parsers (.s2z/SMDL)</span>
-              <span class="tag">Python WebSockets</span>
-              <span class="tag">Game AI &amp; NavMesh</span>
+              <span class="tag">Binary Asset Parsers</span>
+              <span class="tag">Python WebSocket/UDP Bridge</span>
             </div>
 
             <div class="project-actions">
@@ -369,39 +404,151 @@
           </div>
         </article>
 
-        <!-- SECONDARY PROJECTS ROW -->
-        <div class="secondary-projects-grid reveal">
-          <article class="mini-project-card">
+        <!-- PROJECT 3: RUNAWAY ROBOT -->
+        <article class="project-featured reveal" id="project-runaway">
+          <div class="project-media" data-gallery="runaway">
+            <div class="gallery-stage">
+              <img
+                src="./assets/images/runaway_prune.svg"
+                alt="Runaway Robot Stage 1 — Iterative dead-end and unreachable cell pruning in PuzzlePreprocessor.java"
+                class="gallery-main-img"
+                loading="lazy"
+              >
+              <div class="gallery-caption-bar">
+                <span class="gallery-caption-text">Stage 1 · PuzzlePreprocessor cascades through passable neighbors to eliminate dead-end traps</span>
+                <span class="live-badge">SOLVED TO LEVEL 513</span>
+              </div>
+            </div>
+            <div class="gallery-thumbs" role="tablist" aria-label="Runaway Robot Solver Stages">
+              <button
+                type="button"
+                class="thumb-btn active"
+                role="tab"
+                aria-selected="true"
+                data-src="./assets/images/runaway_prune.svg"
+                data-alt="Runaway Robot Stage 1 — Iterative dead-end and unreachable cell pruning in PuzzlePreprocessor.java"
+                data-caption="Stage 1 · PuzzlePreprocessor cascades through passable neighbors to eliminate dead-end traps"
+              >
+                <img src="./assets/images/runaway_prune.svg" alt="Stage 1 Pruning diagram" loading="lazy">
+                <span>1. Prune</span>
+              </button>
+              <button
+                type="button"
+                class="thumb-btn"
+                role="tab"
+                aria-selected="false"
+                data-src="./assets/images/runaway_stack.svg"
+                data-alt="Runaway Robot Stage 2 — Period-folded sub-board stacking in PuzzleAlgorithm.java"
+                data-caption="Stage 2 · PuzzleAlgorithm folds periodic (k·dx, k·dy) tiles via logical OR into one sub-board"
+              >
+                <img src="./assets/images/runaway_stack.svg" alt="Stage 2 Sub-Board Folding diagram" loading="lazy">
+                <span>2. Fold &amp; Stack</span>
+              </button>
+              <button
+                type="button"
+                class="thumb-btn"
+                role="tab"
+                aria-selected="false"
+                data-src="./assets/images/runaway_solve.svg"
+                data-alt="Runaway Robot Stage 3 — Zero-backtracking extraction and evolution through Level 513"
+                data-caption="Stage 3 · PuzzlePostprocessor extracts the repeating R/D loop in O(dx+dy) up to Level 513"
+              >
+                <img src="./assets/images/runaway_solve.svg" alt="Stage 3 Extraction &amp; Evolution diagram" loading="lazy">
+                <span>3. Scale to 513</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="project-body">
             <div class="project-meta-row">
               <span class="project-number">PROJECT 03</span>
-              <span class="project-category">Algorithmic Solver</span>
+              <span class="project-category">Algorithmic Solver · Java &amp; Spring Boot</span>
             </div>
-            <h3 class="mini-project-title">Hacker.org Runaway Robot</h3>
-            <p class="mini-project-desc">
-              Automated solver for the classic Hacker.org Runaway Robot maze-escaping puzzle — finds minimum-length
-              repeating instruction sequences to guide a robot safely through increasingly large obstacle grids.
+            <h3 class="project-title">Hacker.org Runaway Robot Solver</h3>
+            <p class="project-summary">
+              An automated Java &amp; Spring Boot solver for Hacker.org's <em>Runaway Robot</em> challenge, where a robot
+              must escape increasingly massive minefields (up to Level <strong>513</strong>) by repeating a short sequence
+              of Right (<code>R</code>) and Down (<code>D</code>) moves. Rather than exponential backtracking over
+              <code>2^L</code> instruction strings, the solver folds the entire periodic maze into a single pruned sub-board
+              and extracts the escape loop in linear time.
             </p>
+
+            <div class="project-stats-grid">
+              <div class="stat-pill">
+                <span class="stat-num">Lvl 513</span>
+                <span class="stat-lbl">Max Challenge Level Solved</span>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-num">O(dx + dy)</span>
+                <span class="stat-lbl">Zero-Backtrack Extraction</span>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-num">3-Stage</span>
+                <span class="stat-lbl">Prune → Stack → Extract</span>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-num">Spring Boot</span>
+                <span class="stat-lbl">DI, AOP, Jsoup &amp; Jasypt</span>
+              </div>
+            </div>
+
+            <div class="project-tabs" data-tab-group="runaway">
+              <div class="tab-bar" role="tablist" aria-label="Runaway Robot technical deep dive">
+                <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="rr-algo">Core Insight</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="rr-evo">How It Evolved</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="rr-java">Java Architecture</button>
+              </div>
+              <div class="tab-panels">
+                <div class="tab-panel active" id="rr-algo">
+                  <strong>Sub-Board Folding:</strong> For each candidate cycle displacement <code>(dx, dy)</code> with
+                  <code>minMoves ≤ dx+dy ≤ maxMoves</code>, <code>PuzzleAlgorithm</code> jumps along periodic anchors
+                  <code>(k·dx, k·dy)</code>, immediately aborting if any anchor hits a mine. All visited tiles are
+                  stacked with <code>stackBoard()</code> (logical OR of mines) and pruned again — if <code>(0,0)</code>
+                  and <code>(dx,dy)</code> survive, <em>any</em> remaining Right/Down path is a guaranteed global solution.
+                </div>
+                <div class="tab-panel" id="rr-evo">
+                  <strong>Iterative Refinement:</strong> Started with immutable domain models, Java 8 Streams, regex HTML
+                  parsing, and Jasypt-encrypted credentials. Next came fixed-point dead-end pruning
+                  (<code>PuzzlePreprocessor</code>) and Manhattan-shell iteration (<code>PuzzleIterator</code>) to avoid
+                  exponential blowup on huge boards. Finally, hardened the parser and progression loop for boards past
+                  <strong>Level 100</strong> and the edge-case final <strong>Levels 510–513</strong>.
+                </div>
+                <div class="tab-panel" id="rr-java">
+                  Structured with clean constructor dependency injection (<code>@Inject</code> + Lombok), Spring profiles
+                  separating <code>LocalDataFetcher</code> (offline deterministic tests) from <code>HackerOrgDataFetcher</code>
+                  (live Jsoup runner), AOP instrumentation (<code>PuzzleAspect</code>), and comprehensive unit + integration tests.
+                </div>
+              </div>
+            </div>
+
             <div class="tech-tags">
               <span class="tag">Java</span>
               <span class="tag">Spring Boot</span>
               <span class="tag">Maven</span>
               <span class="tag">Project Lombok</span>
+              <span class="tag">Jsoup</span>
+              <span class="tag">Jasypt</span>
+              <span class="tag">Algorithm Design</span>
             </div>
-            <div class="mini-project-actions">
-              <a href="https://github.com/vjeetje/RunawayRobot" target="_blank" rel="noopener noreferrer" class="text-link">
-                View Repository on GitHub →
+
+            <div class="project-actions">
+              <a href="https://github.com/vjeetje/RunawayRobot" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Inspect Code on GitHub ↗
               </a>
             </div>
-          </article>
+          </div>
+        </article>
 
+        <!-- TECHNICAL WRITING HIGHLIGHT -->
+        <div class="secondary-projects-grid secondary-single reveal">
           <article class="mini-project-card">
             <div class="project-meta-row">
-              <span class="project-number">WRITING &amp; OSS</span>
-              <span class="project-category">Technical Publication</span>
+              <span class="project-number">TECHNICAL WRITING &amp; OSS</span>
+              <span class="project-category">LinkedIn Pulse Article</span>
             </div>
             <h3 class="mini-project-title">Java 22: The Constructor Makeover You Need to Know About</h3>
             <p class="mini-project-desc">
-              Deep-dive technical article analyzing JEP 447 (Statements before <code>super(...)</code>) in Java 22 —
+              Technical deep-dive into JEP 447 (Statements before <code>super(...)</code>) in Java 22 —
               exploring how pre-constructor validation, safer initialization, and cleaner inheritance patterns improve
               production Java codebases.
             </p>
@@ -428,14 +575,14 @@
           <span class="section-eyebrow">02 // Career Trajectory</span>
           <h2 class="section-title">Engineering Experience</h2>
           <p class="section-desc">
-            A decade of shipping mission-critical systems across planetary-scale consumer platforms, enterprise data privacy,
-            and geospatial public-sector applications.
+            A decade of shipping mission-critical Java &amp; cloud systems across Google Play developer monetization,
+            enterprise data privacy platforms, and public-sector geospatial applications.
           </p>
         </div>
 
         <div class="filter-bar reveal" id="experience-filters" role="group" aria-label="Filter experience by domain">
           <button type="button" class="filter-pill active" data-filter="all">All Roles (5)</button>
-          <button type="button" class="filter-pill" data-filter="monetization">Monetization</button>
+          <button type="button" class="filter-pill" data-filter="monetization">Play Monetization</button>
           <button type="button" class="filter-pill" data-filter="privacy">Data Privacy</button>
           <button type="button" class="filter-pill" data-filter="distributed">Distributed &amp; Cloud</button>
           <button type="button" class="filter-pill" data-filter="geospatial">Geospatial &amp; Web</button>
@@ -452,8 +599,8 @@
           <span class="section-eyebrow">03 // Technical Depth</span>
           <h2 class="section-title">Skills &amp; Engineering Stack</h2>
           <p class="section-desc">
-            Core production expertise in Java ecosystem &amp; cloud infrastructure, complemented by modern TypeScript,
-            real-time WebGL2 graphics, and an MSc background in Artificial Intelligence.
+            Core production expertise in the Java ecosystem, Google Play monetization infrastructure, Kubernetes/Docker,
+            and enterprise data privacy — grounded in an MSc background in Computer Science and Artificial Intelligence.
           </p>
         </div>
 
@@ -462,7 +609,7 @@
           <button type="button" class="filter-pill" data-skill-cat="languages">Languages</button>
           <button type="button" class="filter-pill" data-skill-cat="backend">Backend &amp; Architecture</button>
           <button type="button" class="filter-pill" data-skill-cat="cloud">Cloud &amp; DevOps</button>
-          <button type="button" class="filter-pill" data-skill-cat="frontend">Frontend &amp; 3D Graphics</button>
+          <button type="button" class="filter-pill" data-skill-cat="frontend">Web &amp; Frontend</button>
           <button type="button" class="filter-pill" data-skill-cat="data">Data, Privacy &amp; AI</button>
         </div>
 
@@ -516,8 +663,8 @@
           <h2 class="contact-title">Interested in working together?</h2>
           <p class="contact-desc">
             Based in <strong>London, United Kingdom</strong>. Always happy to connect with engineering leaders,
-            founders, and fellow engineers working on ambitious distributed systems, monetization, privacy, or real-time
-            interactive technology.
+            founders, and fellow engineers working on developer platforms, monetization, data privacy, or high-scale
+            distributed systems.
           </p>
           <div class="contact-actions">
             <a href="https://www.linkedin.com/in/xrasschaert/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
@@ -542,6 +689,7 @@
         <a href="https://www.linkedin.com/in/xrasschaert/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://vjeetje.github.io/strata-london/?demo=1" target="_blank" rel="noopener noreferrer">STRATA // LONDON</a>
         <a href="https://vjeetje.github.io/savage-drx/" target="_blank" rel="noopener noreferrer">Savage DRX</a>
+        <a href="https://github.com/vjeetje/RunawayRobot" target="_blank" rel="noopener noreferrer">Runaway Robot</a>
       </div>
     </div>
   </footer>
