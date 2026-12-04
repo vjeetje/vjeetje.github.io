@@ -453,6 +453,95 @@ function initPortraitEffects() {
   });
 }
 
+function initAmbientMarginCanvas() {
+  const canvas = document.getElementById('ambient-margin-canvas');
+  if (!canvas || typeof canvas.getContext !== 'function') return;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return;
+
+  const prefersReduced =
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  let w = 0;
+  let h = 0;
+  let dpr = 1;
+  const nodes = [];
+
+  function resize() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = window.innerWidth;
+    h = window.innerHeight;
+    canvas.width = Math.floor(w * dpr);
+    canvas.height = Math.floor(h * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    nodes.length = 0;
+    const gutterW = Math.max(120, (w - 1180) * 0.5);
+    const count = Math.min(56, Math.max(24, Math.floor((gutterW * h) / 14000)));
+    for (let i = 0; i < count; i++) {
+      const onLeft = i % 2 === 0;
+      const x = onLeft
+        ? Math.random() * Math.min(gutterW + 40, w * 0.24)
+        : w - Math.random() * Math.min(gutterW + 40, w * 0.24);
+      nodes.push({
+        x,
+        y: Math.random() * h,
+        vx: (Math.random() - 0.5) * 0.22,
+        vy: (Math.random() - 0.5) * 0.22,
+        r: 1.3 + Math.random() * 1.6,
+        hue: i % 3 === 0 ? '56, 189, 248' : i % 3 === 1 ? '52, 211, 153' : '129, 140, 248',
+        depth: 0.12 + Math.random() * 0.22,
+      });
+    }
+  }
+
+  resize();
+  window.addEventListener('resize', resize, { passive: true });
+
+  function drawFrame() {
+    ctx.clearRect(0, 0, w, h);
+    const sy = window.scrollY || 0;
+    for (let i = 0; i < nodes.length; i++) {
+      const a = nodes[i];
+      if (!prefersReduced) {
+        a.x += a.vx;
+        a.y += a.vy;
+        if (a.y < -20) a.y = h + 20;
+        if (a.y > h + 20) a.y = -20;
+      }
+      a._dy = ((a.y - sy * a.depth) % (h + 40) + (h + 40)) % (h + 40) - 20;
+    }
+
+    for (let i = 0; i < nodes.length; i++) {
+      const a = nodes[i];
+      for (let j = i + 1; j < nodes.length; j++) {
+        const b = nodes[j];
+        const dist = Math.hypot(a.x - b.x, a._dy - b._dy);
+        if (dist < 135) {
+          const alpha = (1 - dist / 135) * 0.24;
+          ctx.strokeStyle = `rgba(${a.hue}, ${alpha.toFixed(3)})`;
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(a.x, a._dy);
+          ctx.lineTo(b.x, b._dy);
+          ctx.stroke();
+        }
+      }
+    }
+
+    for (let i = 0; i < nodes.length; i++) {
+      const a = nodes[i];
+      ctx.fillStyle = `rgba(${a.hue}, 0.65)`;
+      ctx.beginPath();
+      ctx.arc(a.x, a._dy, a.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    window.requestAnimationFrame(drawFrame);
+  }
+
+  window.requestAnimationFrame(drawFrame);
+}
+
 function init() {
   const yearEl = document.getElementById('footer-year');
   if (yearEl) {
@@ -461,6 +550,7 @@ function init() {
 
   initHeroCanvas(document.getElementById('hero-canvas'));
   initPortraitEffects();
+  initAmbientMarginCanvas();
   initGalleries();
   initProjectTabs();
   initExperienceFilters();
