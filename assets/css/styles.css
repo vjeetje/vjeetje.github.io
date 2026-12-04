@@ -181,8 +181,17 @@ code {
 }
 
 .brand-role {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   font-size: 0.74rem;
   color: var(--text-muted);
+}
+
+.inline-brand-logo {
+  display: inline-block;
+  flex-shrink: 0;
+  vertical-align: middle;
 }
 
 .main-nav {
@@ -590,6 +599,9 @@ code {
 }
 
 .hero-portrait-sub {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   font-family: var(--font-mono);
   font-size: 0.7rem;
   color: var(--text-muted);
@@ -636,6 +648,34 @@ code {
   font-size: 0.78rem;
   color: #cbd5e1;
 }
+
+.status-pill-google {
+  border-color: rgba(66, 133, 244, 0.42);
+  background: rgba(15, 23, 42, 0.9);
+  box-shadow: 0 0 24px rgba(66, 133, 244, 0.14);
+}
+
+.status-pill-google strong {
+  color: #f8fafc;
+  font-weight: 700;
+}
+
+.status-google-logo {
+  display: block;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.google-wordmark {
+  display: inline-block;
+  letter-spacing: -0.02em;
+}
+
+.google-wordmark .g-blue { color: #60a5fa; }
+.google-wordmark .g-red { color: #f87171; }
+.google-wordmark .g-yellow { color: #fbbf24; }
+.google-wordmark .g-green { color: #34d399; }
 
 .status-dot {
   width: 8px;
@@ -703,6 +743,16 @@ code {
   backdrop-filter: blur(8px);
 }
 
+.metric-card-google {
+  border-color: rgba(66, 133, 244, 0.38);
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.86), rgba(30, 58, 138, 0.22));
+}
+
+.metric-card-play {
+  border-color: rgba(52, 211, 153, 0.36);
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.86), rgba(6, 78, 59, 0.2));
+}
+
 .metric-value {
   display: block;
   font-family: var(--font-mono);
@@ -710,6 +760,19 @@ code {
   font-weight: 700;
   color: var(--text);
   margin-bottom: 2px;
+}
+
+.metric-value-with-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.metric-logo {
+  display: block;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
 }
 
 .metric-label {
