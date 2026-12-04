@@ -198,7 +198,7 @@ function renderEducationAndCerts() {
   if (eduContainer) {
     const frag = document.createDocumentFragment();
     EDUCATION.forEach((edu) => {
-      const card = el('div', 'edu-card');
+      const card = el('div', edu.isAiMaster ? 'edu-card edu-card-ai' : 'edu-card');
       const top = el('div', 'edu-top');
       const schoolWrap = el('span', 'edu-school-wrap');
       if (edu.icon) {
@@ -213,11 +213,31 @@ function renderEducationAndCerts() {
       }
       schoolWrap.appendChild(el('span', 'edu-school', edu.school));
       top.appendChild(schoolWrap);
-      top.appendChild(el('span', 'edu-year', edu.year));
+
+      const metaRight = el('div', 'edu-top-meta');
+      if (edu.badge) {
+        metaRight.appendChild(el('span', 'edu-ai-badge', edu.badge));
+      }
+      metaRight.appendChild(el('span', 'edu-year', edu.year));
+      top.appendChild(metaRight);
+
       card.appendChild(top);
-      card.appendChild(el('div', 'edu-degree', edu.degree));
+      card.appendChild(el('div', edu.isAiMaster ? 'edu-degree edu-degree-ai' : 'edu-degree', edu.degree));
+      if (edu.focus) {
+        card.appendChild(el('p', 'edu-focus', edu.focus));
+      }
       if (edu.thesis) {
-        card.appendChild(el('div', 'edu-thesis', edu.thesis));
+        card.appendChild(el('div', edu.isAiMaster ? 'edu-thesis edu-thesis-box' : 'edu-thesis', edu.thesis));
+      }
+      if (edu.courses && edu.courses.length) {
+        const coursesBlock = el('div', 'edu-courses-block');
+        coursesBlock.appendChild(el('div', 'edu-courses-label', 'Core AI Coursework'));
+        const courseList = el('div', 'edu-courses');
+        edu.courses.forEach((course) => {
+          courseList.appendChild(el('span', 'edu-course-chip', course));
+        });
+        coursesBlock.appendChild(courseList);
+        card.appendChild(coursesBlock);
       }
       frag.appendChild(card);
     });

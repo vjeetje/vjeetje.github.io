@@ -815,6 +815,11 @@ main,
   background: linear-gradient(145deg, rgba(15, 23, 42, 0.86), rgba(6, 78, 59, 0.2));
 }
 
+.metric-card-ai {
+  border-color: rgba(129, 140, 248, 0.42);
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.86), rgba(49, 46, 129, 0.24));
+}
+
 .metric-value {
   display: block;
   font-family: var(--font-mono);
@@ -1672,6 +1677,17 @@ main,
   background: #34d399;
 }
 
+.edu-card-ai {
+  border-color: rgba(52, 211, 153, 0.34);
+  background: linear-gradient(150deg, rgba(15, 23, 42, 0.94), rgba(6, 78, 59, 0.14) 55%, rgba(30, 58, 138, 0.16));
+  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.32);
+}
+
+.edu-card-ai:hover {
+  border-color: rgba(56, 189, 248, 0.52);
+  box-shadow: 0 12px 30px rgba(2, 6, 23, 0.46);
+}
+
 .cert-card {
   display: flex;
   align-items: center;
@@ -1717,8 +1733,28 @@ main,
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 6px;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-bottom: 8px;
+}
+
+.edu-top-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.edu-ai-badge {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(52, 211, 153, 0.14);
+  border: 1px solid rgba(52, 211, 153, 0.38);
+  color: #6ee7b7;
+  letter-spacing: 0.01em;
 }
 
 .edu-school-wrap {
@@ -1746,15 +1782,74 @@ main,
 }
 
 .edu-degree {
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   color: #cbd5e1;
   margin-bottom: 4px;
+}
+
+.edu-degree-ai {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #f8fafc;
+  margin-bottom: 6px;
+}
+
+.edu-focus {
+  margin: 0 0 10px;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--text-muted);
 }
 
 .edu-thesis {
   font-size: 0.82rem;
   color: var(--text-muted);
   font-style: italic;
+}
+
+.edu-thesis-box {
+  margin: 0 0 12px;
+  padding: 8px 12px;
+  border-left: 2.5px solid #34d399;
+  background: rgba(52, 211, 153, 0.07);
+  border-radius: 0 8px 8px 0;
+  font-style: normal;
+  font-size: 0.82rem;
+  color: #e2e8f0;
+  line-height: 1.45;
+}
+
+.edu-courses-block {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.edu-courses-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #7dd3fc;
+  margin-bottom: 7px;
+}
+
+.edu-courses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.edu-course-chip {
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.76);
+  border: 1px solid rgba(56, 189, 248, 0.26);
+  color: #cbd5e1;
+  line-height: 1.2;
 }
 
 .cert-name {
