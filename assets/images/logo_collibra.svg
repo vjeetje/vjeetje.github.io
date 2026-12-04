@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Collibra">
+  <rect x="3" y="3" width="42" height="42" rx="11" fill="rgba(120,190,32,0.16)" stroke="#78BE20" stroke-width="2.2"/>
+  <path fill="none" stroke="#84CC16" stroke-width="4.2" stroke-linecap="round" d="M31.5 16.5A11 11 0 1 0 31.5 31.5"/>
+  <circle cx="32.5" cy="24" r="3.2" fill="#34D399"/>
+</svg>

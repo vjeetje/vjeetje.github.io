@@ -83,14 +83,15 @@ function renderExperience(filter = 'all') {
     const left = el('div');
 
     const companyRow = el('div', 'exp-company-row');
-    if (isGoogle) {
-      const gLogo = document.createElement('img');
-      gLogo.src = './assets/images/logo_google_g.svg';
-      gLogo.alt = 'Google';
-      gLogo.className = 'exp-company-logo';
-      gLogo.width = 22;
-      gLogo.height = 22;
-      companyRow.appendChild(gLogo);
+    if (item.icon) {
+      const cLogo = document.createElement('img');
+      cLogo.src = item.icon;
+      cLogo.alt = item.company;
+      cLogo.className = 'exp-company-logo';
+      cLogo.width = 24;
+      cLogo.height = 24;
+      cLogo.loading = 'lazy';
+      companyRow.appendChild(cLogo);
     }
     companyRow.appendChild(el('h3', 'exp-company', item.company));
     if (item.badge) {

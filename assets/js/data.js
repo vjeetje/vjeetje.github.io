@@ -1,6 +1,7 @@
 export const EXPERIENCE = [
   {
     company: 'Google',
+    icon: './assets/images/logo_google_g.svg',
     badge: 'Current · 5 years',
     role: 'Senior Software Engineer (Nov 2026 – Present) · Software Engineer (Jan 2022 – Nov 2026)',
     dates: 'Jan 2022 – Present',
@@ -19,6 +20,7 @@ export const EXPERIENCE = [
   },
   {
     company: 'Collibra',
+    icon: './assets/images/logo_collibra.svg',
     badge: 'Data Intelligence Cloud',
     role: 'Software Engineer',
     dates: 'Mar 2021 – Dec 2021',
@@ -36,6 +38,7 @@ export const EXPERIENCE = [
   },
   {
     company: 'Privitar (Acquired by Informatica)',
+    icon: './assets/images/logo_privitar.svg',
     badge: 'Team Lead',
     role: 'Software Engineer Team Lead',
     dates: 'Sep 2018 – Mar 2021',
@@ -55,6 +58,7 @@ export const EXPERIENCE = [
   },
   {
     company: 'AC Partners',
+    icon: './assets/images/logo_ac_partners.svg',
     badge: 'Consultancy',
     role: 'Full Stack Software Engineer',
     dates: 'Sep 2016 – Aug 2018',
@@ -73,6 +77,7 @@ export const EXPERIENCE = [
   },
   {
     company: 'DXC Technology',
+    icon: './assets/images/logo_dxc.svg',
     badge: 'Consultancy',
     role: 'Full Stack Engineer',
     dates: 'Oct 2015 – Sep 2016',
