@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Belgium">
+  <defs><clipPath id="beClip"><rect x="4" y="9" width="40" height="30" rx="6"/></clipPath></defs>
+  <g clip-path="url(#beClip)">
+    <rect x="4" y="9" width="13.4" height="30" fill="#111827"/>
+    <rect x="17.4" y="9" width="13.2" height="30" fill="#facc15"/>
+    <rect x="30.6" y="9" width="13.4" height="30" fill="#ef4444"/>
+  </g>
+  <rect x="4" y="9" width="40" height="30" rx="6" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+</svg>

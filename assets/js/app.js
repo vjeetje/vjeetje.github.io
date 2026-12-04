@@ -216,8 +216,20 @@ function renderEducationAndCerts() {
     const frag = document.createDocumentFragment();
     CERTIFICATIONS.forEach((cert) => {
       const card = el('div', 'cert-card');
-      card.appendChild(el('div', 'cert-name', cert.name));
-      card.appendChild(el('div', 'cert-issuer', cert.issuer));
+      if (cert.icon) {
+        const icon = document.createElement('img');
+        icon.src = cert.icon;
+        icon.alt = cert.alt || '';
+        icon.className = 'cert-icon';
+        icon.width = 36;
+        icon.height = 36;
+        icon.loading = 'lazy';
+        card.appendChild(icon);
+      }
+      const body = el('div', 'cert-body');
+      body.appendChild(el('div', 'cert-name', cert.name));
+      body.appendChild(el('div', 'cert-issuer', cert.issuer));
+      card.appendChild(body);
       frag.appendChild(card);
     });
     certContainer.replaceChildren(frag);

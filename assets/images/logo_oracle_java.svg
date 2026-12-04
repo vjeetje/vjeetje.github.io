@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Oracle Java">
+  <rect x="3" y="3" width="42" height="42" rx="11" fill="rgba(248,113,113,0.14)" stroke="rgba(248,113,113,0.55)" stroke-width="2.2"/>
+  <path fill="none" stroke="#f87171" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M14 23h15v6a7 7 0 0 1-7 7h-1a7 7 0 0 1-7-7v-6zM29 24h3.5a3.5 3.5 0 0 1 0 7H29M12 39h20"/>
+  <path fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" d="M18.5 17.5c0-2 2-2.5 2-4.5M24 17.5c0-2 2-2.5 2-4.5"/>
+</svg>

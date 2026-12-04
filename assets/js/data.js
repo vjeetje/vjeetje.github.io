@@ -203,18 +203,32 @@ export const CERTIFICATIONS = [
   {
     name: 'Oracle Certified Associate, Java SE 8 Programmer I',
     issuer: 'Oracle',
+    icon: './assets/images/logo_oracle_java.svg',
+    alt: 'Oracle Java',
+  },
+  {
+    name: 'Emergency First Aid at Work',
+    issuer: '🇬🇧 British Red Cross · Jan 2023',
+    icon: './assets/images/logo_red_cross.svg',
+    alt: 'British Red Cross',
   },
   {
     name: 'Kubernetes: Package Management with Helm',
     issuer: 'LinkedIn Learning · Nov 2021',
+    icon: './assets/images/logo_kubernetes.svg',
+    alt: 'Kubernetes',
   },
   {
     name: 'Kubernetes: Microservices & Learning Kubernetes',
     issuer: 'LinkedIn Learning · Nov 2021',
+    icon: './assets/images/logo_kubernetes.svg',
+    alt: 'Kubernetes',
   },
   {
     name: 'Learning Docker',
     issuer: 'LinkedIn Learning · Nov 2021',
+    icon: './assets/images/logo_docker.svg',
+    alt: 'Docker',
   },
 ];
 

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Kubernetes">
+  <rect x="3" y="3" width="42" height="42" rx="11" fill="rgba(56,189,248,0.14)" stroke="rgba(56,189,248,0.55)" stroke-width="2.2"/>
+  <polygon fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linejoin="round" points="24,10 35,15.5 37.5,27.5 30,36.5 18,36.5 10.5,27.5 13,15.5"/>
+  <circle cx="24" cy="24" r="4.5" fill="none" stroke="#38bdf8" stroke-width="2.4"/>
+  <path stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" d="M24 10v9.5M35 15.5l-7.2 5.6M37.5 27.5l-9.2-2.2M30 36.5l-4-8.2M18 36.5l4-8.2M10.5 27.5l9.2-2.2M13 15.5l7.2 5.6"/>
+</svg>

@@ -1609,10 +1609,44 @@ code {
 }
 
 .cert-card {
-  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
   border-radius: var(--radius-md);
   background: var(--surface);
   border: 1px solid var(--border);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.cert-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
+.cert-icon {
+  display: block;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+.cert-body {
+  min-width: 0;
+}
+
+.lang-icon {
+  display: block;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  margin-bottom: 6px;
+}
+
+.lang-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
 }
 
 .edu-top {
