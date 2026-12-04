@@ -390,6 +390,76 @@ function initScrollAndNav() {
   }
 }
 
+function initPortraitEffects() {
+  const wrap = document.getElementById('hero-portrait-wrap');
+  const ring = document.getElementById('hero-portrait-ring');
+  if (!wrap || !ring) return;
+
+  const buttons = Array.from(wrap.querySelectorAll('.portrait-fx-btn'));
+  const validModes = new Set(['halo', 'tilt', 'orbital', 'signature']);
+
+  function setMode(mode, persist = true) {
+    const next = validModes.has(mode) ? mode : 'signature';
+    wrap.setAttribute('data-portrait-fx', next);
+    buttons.forEach((btn) => {
+      const isActive = btn.dataset.fx === next;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-checked', isActive ? 'true' : 'false');
+    });
+    if (next !== 'tilt' && next !== 'signature') {
+      wrap.style.setProperty('--tilt-x', '0deg');
+      wrap.style.setProperty('--tilt-y', '0deg');
+      wrap.style.setProperty('--sheen-opacity', '0');
+    }
+    if (persist) {
+      try {
+        window.localStorage.setItem('xr_portrait_fx', next);
+      } catch (_) {
+        // Ignore storage errors in private browsing
+      }
+    }
+  }
+
+  let saved = 'signature';
+  try {
+    const stored = window.localStorage.getItem('xr_portrait_fx');
+    if (stored && validModes.has(stored)) saved = stored;
+  } catch (_) {
+    // Ignore storage errors
+  }
+  setMode(saved, false);
+
+  buttons.forEach((btn) => {
+    btn.addEventListener('click', () => setMode(btn.dataset.fx || 'signature', true));
+  });
+
+  const prefersReduced =
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!prefersReduced) {
+    ring.addEventListener('pointermove', (ev) => {
+      const mode = wrap.getAttribute('data-portrait-fx');
+      if (mode !== 'tilt' && mode !== 'signature') return;
+      const rect = ring.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const nx = Math.max(-1, Math.min(1, ((ev.clientX - rect.left) / rect.width) * 2 - 1));
+      const ny = Math.max(-1, Math.min(1, ((ev.clientY - rect.top) / rect.height) * 2 - 1));
+      wrap.style.setProperty('--tilt-x', `${(-ny * 12).toFixed(2)}deg`);
+      wrap.style.setProperty('--tilt-y', `${(nx * 12).toFixed(2)}deg`);
+      wrap.style.setProperty('--sheen-x', `${(((nx + 1) / 2) * 100).toFixed(1)}%`);
+      wrap.style.setProperty('--sheen-y', `${(((ny + 1) / 2) * 100).toFixed(1)}%`);
+      wrap.style.setProperty('--sheen-opacity', '1');
+    });
+
+    ring.addEventListener('pointerleave', () => {
+      wrap.style.setProperty('--tilt-x', '0deg');
+      wrap.style.setProperty('--tilt-y', '0deg');
+      wrap.style.setProperty('--sheen-opacity', '0');
+    });
+  }
+}
+
 function init() {
   const yearEl = document.getElementById('footer-year');
   if (yearEl) {
@@ -397,6 +467,7 @@ function init() {
   }
 
   initHeroCanvas(document.getElementById('hero-canvas'));
+  initPortraitEffects();
   initGalleries();
   initProjectTabs();
   initExperienceFilters();
