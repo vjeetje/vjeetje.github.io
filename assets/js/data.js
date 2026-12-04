@@ -4,7 +4,7 @@ export const EXPERIENCE = [
     badge: 'Current · 5 yrs',
     role: 'Senior Software Engineer (Nov 2026 – Present) · Software Engineer (Jan 2022 – Nov 2026)',
     dates: 'Jan 2022 – Present',
-    location: 'London, United Kingdom',
+    location: '🇬🇧 London, United Kingdom',
     domains: ['monetization', 'distributed'],
     summary:
       'Driving Google Play Developer Monetization and Google Play Console to be the Platform of Choice for both Developers and Buyers as the most trusted marketplace.',
@@ -22,7 +22,7 @@ export const EXPERIENCE = [
     badge: 'Data Intelligence Cloud',
     role: 'Software Engineer',
     dates: 'Mar 2021 – Dec 2021',
-    location: 'Brussels, Belgium',
+    location: '🇧🇪 Brussels, Belgium',
     domains: ['privacy', 'distributed'],
     summary:
       'Engineered automated privacy governance workflows for Global 2000 enterprises on Collibra’s Data Intelligence Cloud.',
@@ -39,7 +39,7 @@ export const EXPERIENCE = [
     badge: 'Team Lead',
     role: 'Software Engineer Team Lead',
     dates: 'Sep 2018 – Mar 2021',
-    location: 'London, United Kingdom',
+    location: '🇬🇧 London, United Kingdom',
     domains: ['privacy', 'distributed'],
     summary:
       'Led engineering for Privitar’s policy-based Data Privacy Platform, delivering reversible tokenisation for large-scale data pipelines prior to its acquisition by Informatica.',
@@ -58,7 +58,7 @@ export const EXPERIENCE = [
     badge: 'Consultancy',
     role: 'Full Stack Software Engineer',
     dates: 'Sep 2016 – Aug 2018',
-    location: 'Brussels, Belgium',
+    location: '🇧🇪 Brussels, Belgium',
     domains: ['geospatial', 'distributed'],
     summary:
       'Full-stack spatial engineering and resilient backend architecture for public-sector environmental planning in Flanders.',
@@ -76,7 +76,7 @@ export const EXPERIENCE = [
     badge: 'Consultancy',
     role: 'Full Stack Engineer',
     dates: 'Oct 2015 – Sep 2016',
-    location: 'Brussels, Belgium',
+    location: '🇧🇪 Brussels, Belgium',
     domains: ['geospatial'],
     summary:
       'Delivered legal-tech web portals and phased production data migrations under tight statutory deadlines.',
@@ -174,25 +174,25 @@ export const SKILL_GROUPS = [
 
 export const EDUCATION = [
   {
-    school: 'KU Leuven',
+    school: '🇧🇪 KU Leuven',
     year: '2015',
     degree: 'Master after Master’s Degree — Artificial Intelligence',
     thesis: 'Thesis: "CSI Leuven: Bloodstain Pattern Analysis"',
   },
   {
-    school: 'KU Leuven',
+    school: '🇧🇪 KU Leuven',
     year: '2014',
     degree: 'Master of Science — Computer Science (Artificial Intelligence)',
     thesis: 'Thesis: "iMauve: Incrementeel leren van lineaire modelbomen"',
   },
   {
-    school: 'Ghent University',
+    school: '🇧🇪 Ghent University',
     year: '2012',
     degree: 'Bachelor of Science in Engineering — Electrical & Electronics Engineering',
     thesis: '',
   },
   {
-    school: 'Ghent University',
+    school: '🇧🇪 Ghent University',
     year: '2011',
     degree: 'Bachelor of Science in Engineering — Computer Science',
     thesis: '',
