@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- TODO(security): GitHub Pages static hosting does not support custom HTTP response headers
+       for X-Frame-Options or CSP frame-ancestors; strict client-side CSP is enforced below. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Xavier Rasschaert — Senior Software Engineer at Google in London. Distributed systems, monetization platforms, data privacy, and real-time WebGL2 graphics.">
+  <meta property="og:title" content="Xavier Rasschaert — Senior Software Engineer">
+  <meta property="og:description" content="Senior Software Engineer at Google (London). Explore interactive 3D WebGL2 projects including STRATA // LONDON and Savage DRX.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vjeetje.github.io/">
+  <title>Xavier Rasschaert — Senior Software Engineer</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Xavier Rasschaert Home">
+        <span class="brand-mark" aria-hidden="true">XR</span>
+        <span class="brand-text">
+          <span class="brand-name">Xavier Rasschaert</span>
+          <span class="brand-role">Senior Software Engineer</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="cmd-palette-trigger" class="cmd-trigger" aria-label="Open quick navigation palette">
+          <span class="cmd-trigger-label">Quick Jump</span>
+          <kbd class="kbd">⌘K</kbd>
+        </button>
+        <a href="https://www.linkedin.com/in/xrasschaert/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+          LinkedIn
+        </a>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav hidden" aria-label="Mobile Navigation">
+      <a href="#projects" class="mobile-nav-link">Projects</a>
+      <a href="#experience" class="mobile-nav-link">Experience</a>
+      <a href="#skills" class="mobile-nav-link">Skills</a>
+      <a href="#education" class="mobile-nav-link">Education</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section id="top" class="hero">
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-badge-row">
+          <span class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            London, United Kingdom · Senior Software Engineer at Google
+          </span>
+        </div>
+
+        <h1 class="hero-title">
+          Building <span class="text-gradient">high-scale systems</span>,<br>
+          privacy platforms &amp; <span class="text-gradient-alt">real-time 3D worlds</span>.
+        </h1>
+
+        <p class="hero-subtitle">
+          Senior Software Engineer with <strong>10+ years of experience</strong> across planetary-scale monetization
+          (Google Play User Choice Billing), enterprise data privacy (Collibra, Privitar), and low-level WebGL2 graphics.
+          Hold dual Master's degrees in Computer Science &amp; Artificial Intelligence.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#projects" class="btn btn-primary btn-lg">
+            Explore Interactive Projects
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="https://github.com/vjeetje" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+            GitHub (@vjeetje)
+          </a>
+          <a href="https://www.linkedin.com/in/xrasschaert/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">
+            LinkedIn Profile
+          </a>
+        </div>
+
+        <div class="hero-metrics" aria-label="Career Highlights">
+          <div class="metric-card">
+            <span class="metric-value">10+ yrs</span>
+            <span class="metric-label">Production Engineering</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">5 yrs</span>
+            <span class="metric-label">Google Play Monetization</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">4 Degrees</span>
+            <span class="metric-label">2× MSc (AI/CS) · 2× BSc</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">60 FPS</span>
+            <span class="metric-label">Real-Time WebGL2 Systems</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 // Featured Engineering Projects</span>
+          <h2 class="section-title">Interactive Systems &amp; Live Demos</h2>
+          <p class="section-desc">
+            Every project below is fully open-source on GitHub and engineered to run directly in your browser.
+            Launch the live demos to inspect the WebGL2 pipelines, real-time telemetry, and architecture firsthand.
+          </p>
+        </div>
+
+        <!-- PROJECT 1: STRATA // LONDON -->
+        <article class="project-featured reveal" id="project-strata">
+          <div class="project-media">
+            <div class="gallery-stage">
+              <img
+                id="strata-main-img"
+                src="./assets/images/hero_tower_bridge.png"
+                alt="STRATA // LONDON — Tower Bridge at golden hour with live TfL trains and Thames Clippers"
+                class="gallery-main-img"
+                loading="eager"
+              >
+              <div class="gallery-caption-bar">
+                <span id="strata-caption" class="gallery-caption-text">Tower Bridge · Golden Hour with live TfL rail, Thames Clippers &amp; 260k OSM buildings</span>
+                <span class="live-badge">WEBGL2 · 60 FPS</span>
+              </div>
+            </div>
+            <div class="gallery-thumbs" role="tablist" aria-label="STRATA London Screenshots">
+              <button
+                type="button"
+                class="thumb-btn active"
+                role="tab"
+                aria-selected="true"
+                data-src="./assets/images/hero_tower_bridge.png"
+                data-alt="STRATA // LONDON — Tower Bridge at golden hour with live TfL trains and Thames Clippers"
+                data-caption="Tower Bridge · Golden Hour with live TfL rail, Thames Clippers &amp; 260k OSM buildings"
+              >
+                <img src="./assets/images/hero_tower_bridge.png" alt="Tower Bridge thumbnail" loading="lazy">
+                <span>Tower Bridge</span>
+              </button>
+              <button
+                type="button"
+                class="thumb-btn"
+                role="tab"
+                aria-selected="false"
+                data-src="./assets/images/bank_xray.png"
+                data-alt="STRATA // LONDON — Subterranean Underground X-Ray peel at Bank junction"
+                data-caption="Bank X-Ray · Hardware early-Z subterranean peel exposing 13 Tube, DLR &amp; Elizabeth lines"
+              >
+                <img src="./assets/images/bank_xray.png" alt="Bank X-Ray thumbnail" loading="lazy">
+                <span>Bank X-Ray</span>
+              </button>
+              <button
+                type="button"
+                class="thumb-btn"
+                role="tab"
+                aria-selected="false"
+                data-src="./assets/images/canary_wharf.png"
+                data-alt="STRATA // LONDON — Canary Wharf Docklands skyline and DLR"
+                data-caption="Canary Wharf · 16×8 spatial tile LOD instancing, DLR trains &amp; tidal Thames Gerstner wakes"
+              >
+                <img src="./assets/images/canary_wharf.png" alt="Canary Wharf thumbnail" loading="lazy">
+                <span>Canary Wharf</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta-row">
+              <span class="project-number">PROJECT 01</span>
+              <span class="project-category">Geospatial Digital Twin · TfL Live Telemetry</span>
+            </div>
+            <h3 class="project-title">STRATA // LONDON</h3>
+            <p class="project-summary">
+              A real-time 3D digital twin covering <strong>925 km² of Greater London</strong> (Heathrow to the Thames Barrier),
+              fusing 8 live open-data feeds — TfL Tube, DLR &amp; Elizabeth line trains across 13 lines and 392 stations,
+              Thames Clippers, ADS-B aircraft, JamCams, weather, and UK Environment Agency tidal gauges — over
+              <strong>260,000 OpenStreetMap buildings</strong> at 60 FPS.
+            </p>
+
+            <div class="project-stats-grid">
+              <div class="stat-pill">
+                <span class="stat-num">260k</span>
+                <span class="stat-lbl">OSM Buildings (8.3 MB bin)</span>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-num">13 Lines</span>
+                <span class="stat-lbl">392 TfL Stations + X-Ray</span>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-num">8 Feeds</span>
+                <span class="stat-lbl">Multi-Provider Failover</span>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-num">85+ Tests</span>
+                <span class="stat-lbl">Unit, BFF &amp; Headless E2E</span>
+              </div>
+            </div>
+
+            <div class="project-tabs" data-tab-group="strata">
+              <div class="tab-bar" role="tablist" aria-label="STRATA engineering details">
+                <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="strata-arch">Architecture</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="strata-perf">Graphics &amp; Perf</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="strata-resilience">Resilience</button>
+              </div>
+              <div class="tab-panels">
+                <div class="tab-panel active" id="strata-arch">
+                  Unifies WGS84, UK ODN tidal heights, QNH-adjusted ADS-B altitudes, and subterranean Tube depths in a
+                  right-handed local ENU frame anchored at Charing Cross. Python 3 BFF polls 9 threaded feeds with SSE diffs
+                  and auto-falls back to a self-contained static Portfolio Demo on GitHub Pages.
+                </div>
+                <div class="tab-panel" id="strata-perf">
+                  16×8 spatial tiles × 2 LOD tiers of <code>InstancedMesh</code> stay opaque (hardware early-Z) and only flip
+                  to transparent during the X-Ray peel. CPU computes float64 origin-relative Mercator offsets so the GLSL
+                  shader avoids float32 jitter across 44 km without per-pixel <code>log</code>/<code>tan</code>.
+                </div>
+                <div class="tab-panel" id="strata-resilience">
+                  4-provider ADS-B failover cascade, 3-gauge Thames tide failover, per-provider 429 backoff, zero-GC
+                  simulation loops, and a 6-failure tile circuit-breaker with zero 404 console spam on static hosts.
+                </div>
+              </div>
+            </div>
+
+            <div class="tech-tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">React 18</span>
+              <span class="tag">Three.js / WebGL2</span>
+              <span class="tag">GLSL Shaders</span>
+              <span class="tag">Python BFF / SSE</span>
+              <span class="tag">TfL Unified API</span>
+              <span class="tag">OpenStreetMap</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://vjeetje.github.io/strata-london/?demo=1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Launch Live 3D Demo ↗
+              </a>
+              <a href="https://vjeetje.github.io/strata-london/?demo=1&amp;tour=1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                45s Guided Tour ↗
+              </a>
+              <a href="https://github.com/vjeetje/strata-london" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                GitHub Repo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 2: SAVAGE DRX -->
+        <article class="project-featured project-featured-alt reveal" id="project-savage">
+          <div class="project-media">
+            <div class="savage-preview-stage">
+              <canvas id="savage-radar-canvas" class="savage-radar-canvas" aria-label="Interactive Savage DRX WebGL2 tactical radar visualization"></canvas>
+              <div class="savage-preview-overlay">
+                <div class="savage-hud-top">
+                  <span class="savage-tag">SILVERBACK-STYLE WEBGL2 ENGINE</span>
+                  <span class="live-badge live-badge-amber">PLAYABLE IN BROWSER</span>
+                </div>
+                <div class="savage-hud-bottom">
+                  <div class="savage-telemetry">
+                    <span>4-PASS PBR PIPELINE</span>
+                    <span>2048² PCF SHADOWS</span>
+                    <span>HDR BLOOM + ACES</span>
+                    <span>ZERO DEPENDENCIES</span>
+                  </div>
+                  <p class="savage-preview-hint">Move cursor over tactical radar to scan Newerth battlefield</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta-row">
+              <span class="project-number">PROJECT 02</span>
+              <span class="project-category">WebGL2 Game Engine · Real-Time Strategy Shooter Port</span>
+            </div>
+            <h3 class="project-title">Savage DRX — WebGL2 Source Port</h3>
+            <p class="project-summary">
+              A standalone, zero-dependency <strong>Real-Time Strategy Shooter (RTSS)</strong> engine modeled after S2 Games'
+              <em>Savage: The Battle for Newerth</em>, <em>Savage XR</em>, and <em>Savage DRX</em>. Combines an authentic
+              3rd-person melee / 1st-person ranged action engine with a full overhead RTS Commander view, procedural
+              256×256 PBR texture arrays, WebAudio synthesis, and a client-side binary <code>.s2z</code> / <code>SMDL</code> asset importer.
+            </p>
+
+            <div class="project-stats-grid">
+              <div class="stat-pill">
+                <span class="stat-num">0 Deps</span>
+                <span class="stat-lbl">Pure ES Modules + WebGL2</span>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-num">4-Pass</span>
+                <span class="stat-lbl">Shadow, PBR, Bloom, ACES</span>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-num">RTSS</span>
+                <span class="stat-lbl">FPS/Melee + RTS Commander</span>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-num">In-Memory</span>
+                <span class="stat-lbl">.s2z / SMDL / .tga Parser</span>
+              </div>
+            </div>
+
+            <div class="project-tabs" data-tab-group="savage">
+              <div class="tab-bar" role="tablist" aria-label="Savage DRX engineering details">
+                <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="savage-gfx">4-Pass Renderer</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="savage-assets">Binary Importer</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="savage-gameplay">Gameplay &amp; Net</button>
+              </div>
+              <div class="tab-panels">
+                <div class="tab-panel active" id="savage-gfx">
+                  Custom hand-written WebGL2 renderer with 2048×2048 Percentage-Closer Filtered (PCF) directional shadows,
+                  procedural 256×256 PBR albedo + tangent-space normal texture arrays, glowing 3-hit melee blade trails,
+                  and post-process HDR Bloom with ACES filmic tone mapping.
+                </div>
+                <div class="tab-panel" id="savage-assets">
+                  OpenMW / ioquake3 style architecture: runs out of the box with procedural Newerth HD rigs, or parses
+                  official Silverback <code>.s2z</code> ZIP archives, <code>SMDL</code> <code>.model</code> meshes,
+                  <code>.clip</code> animations, and <code>.tga</code> textures directly in browser memory with zero server uploads.
+                </div>
+                <div class="tab-panel" id="savage-gameplay">
+                  Seamless switching between Field Warrior (3rd-person melee block/pounce/interrupt + 1st-person ranged
+                  with sniper scope) and RTS Commander (Gold/Redstone economy, 6 tech structures, Tier I–III upgrades),
+                  plus a hardened local Python WebSocket multiplayer bridge.
+                </div>
+              </div>
+            </div>
+
+            <div class="tech-tags">
+              <span class="tag">WebGL2 / GLSL</span>
+              <span class="tag">JavaScript (ES Modules)</span>
+              <span class="tag">WebAudio API</span>
+              <span class="tag">Binary Parsers (.s2z/SMDL)</span>
+              <span class="tag">Python WebSockets</span>
+              <span class="tag">Game AI &amp; NavMesh</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://vjeetje.github.io/savage-drx/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Play Live in Browser ↗
+              </a>
+              <a href="https://github.com/vjeetje/savage-drx" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                GitHub Repo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- SECONDARY PROJECTS ROW -->
+        <div class="secondary-projects-grid reveal">
+          <article class="mini-project-card">
+            <div class="project-meta-row">
+              <span class="project-number">PROJECT 03</span>
+              <span class="project-category">Algorithmic Solver</span>
+            </div>
+            <h3 class="mini-project-title">Hacker.org Runaway Robot</h3>
+            <p class="mini-project-desc">
+              Automated solver for the classic Hacker.org Runaway Robot maze-escaping puzzle — finds minimum-length
+              repeating instruction sequences to guide a robot safely through increasingly large obstacle grids.
+            </p>
+            <div class="tech-tags">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Maven</span>
+              <span class="tag">Project Lombok</span>
+            </div>
+            <div class="mini-project-actions">
+              <a href="https://github.com/vjeetje/RunawayRobot" target="_blank" rel="noopener noreferrer" class="text-link">
+                View Repository on GitHub →
+              </a>
+            </div>
+          </article>
+
+          <article class="mini-project-card">
+            <div class="project-meta-row">
+              <span class="project-number">WRITING &amp; OSS</span>
+              <span class="project-category">Technical Publication</span>
+            </div>
+            <h3 class="mini-project-title">Java 22: The Constructor Makeover You Need to Know About</h3>
+            <p class="mini-project-desc">
+              Deep-dive technical article analyzing JEP 447 (Statements before <code>super(...)</code>) in Java 22 —
+              exploring how pre-constructor validation, safer initialization, and cleaner inheritance patterns improve
+              production Java codebases.
+            </p>
+            <div class="tech-tags">
+              <span class="tag">Java 22</span>
+              <span class="tag">JEP 447</span>
+              <span class="tag">JVM Architecture</span>
+              <span class="tag">Google AIPs</span>
+            </div>
+            <div class="mini-project-actions">
+              <a href="https://www.linkedin.com/pulse/java-22-constructor-makeover-you-need-know-xavier-rasschaert-disje/" target="_blank" rel="noopener noreferrer" class="text-link">
+                Read Article on LinkedIn →
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE TIMELINE SECTION -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 // Career Trajectory</span>
+          <h2 class="section-title">Engineering Experience</h2>
+          <p class="section-desc">
+            A decade of shipping mission-critical systems across planetary-scale consumer platforms, enterprise data privacy,
+            and geospatial public-sector applications.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="experience-filters" role="group" aria-label="Filter experience by domain">
+          <button type="button" class="filter-pill active" data-filter="all">All Roles (5)</button>
+          <button type="button" class="filter-pill" data-filter="monetization">Monetization</button>
+          <button type="button" class="filter-pill" data-filter="privacy">Data Privacy</button>
+          <button type="button" class="filter-pill" data-filter="distributed">Distributed &amp; Cloud</button>
+          <button type="button" class="filter-pill" data-filter="geospatial">Geospatial &amp; Web</button>
+        </div>
+
+        <div id="experience-list" class="timeline" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS & ARCHITECTURE MATRIX -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 // Technical Depth</span>
+          <h2 class="section-title">Skills &amp; Engineering Stack</h2>
+          <p class="section-desc">
+            Core production expertise in Java ecosystem &amp; cloud infrastructure, complemented by modern TypeScript,
+            real-time WebGL2 graphics, and an MSc background in Artificial Intelligence.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="skills-filters" role="group" aria-label="Filter skills by category">
+          <button type="button" class="filter-pill active" data-skill-cat="all">All Domains</button>
+          <button type="button" class="filter-pill" data-skill-cat="languages">Languages</button>
+          <button type="button" class="filter-pill" data-skill-cat="backend">Backend &amp; Architecture</button>
+          <button type="button" class="filter-pill" data-skill-cat="cloud">Cloud &amp; DevOps</button>
+          <button type="button" class="filter-pill" data-skill-cat="frontend">Frontend &amp; 3D Graphics</button>
+          <button type="button" class="filter-pill" data-skill-cat="data">Data, Privacy &amp; AI</button>
+        </div>
+
+        <div id="skills-grid" class="skills-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CREDENTIALS -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 // Academic Foundation</span>
+          <h2 class="section-title">Education, Certifications &amp; Languages</h2>
+        </div>
+
+        <div class="edu-layout">
+          <div class="edu-column reveal">
+            <h3 class="subsection-title">University Degrees</h3>
+            <div id="education-list" class="edu-cards"></div>
+          </div>
+
+          <div class="edu-column reveal">
+            <h3 class="subsection-title">Certifications &amp; Credentials</h3>
+            <div id="certifications-list" class="cert-cards"></div>
+
+            <h3 class="subsection-title subsection-title-spaced">Languages</h3>
+            <div class="lang-grid">
+              <div class="lang-card">
+                <span class="lang-name">Dutch</span>
+                <span class="lang-level">Native / Bilingual</span>
+              </div>
+              <div class="lang-card">
+                <span class="lang-name">English</span>
+                <span class="lang-level">Full Professional</span>
+              </div>
+              <div class="lang-card">
+                <span class="lang-name">French</span>
+                <span class="lang-level">Limited Working</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / CTA SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="section-eyebrow">05 // Let's Connect</span>
+          <h2 class="contact-title">Interested in working together?</h2>
+          <p class="contact-desc">
+            Based in <strong>London, United Kingdom</strong>. Always happy to connect with engineering leaders,
+            founders, and fellow engineers working on ambitious distributed systems, monetization, privacy, or real-time
+            interactive technology.
+          </p>
+          <div class="contact-actions">
+            <a href="https://www.linkedin.com/in/xrasschaert/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              Message on LinkedIn ↗
+            </a>
+            <a href="https://github.com/vjeetje" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+              Explore GitHub (@vjeetje) ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        © <span id="footer-year">2026</span> Xavier Rasschaert · Hosted on GitHub Pages
+      </p>
+      <div class="footer-links">
+        <a href="https://github.com/vjeetje" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/xrasschaert/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://vjeetje.github.io/strata-london/?demo=1" target="_blank" rel="noopener noreferrer">STRATA // LONDON</a>
+        <a href="https://vjeetje.github.io/savage-drx/" target="_blank" rel="noopener noreferrer">Savage DRX</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE COMMAND PALETTE MODAL -->
+  <div id="cmd-modal" class="cmd-modal hidden" role="dialog" aria-modal="true" aria-labelledby="cmd-modal-title">
+    <div class="cmd-backdrop" id="cmd-backdrop"></div>
+    <div class="cmd-dialog">
+      <div class="cmd-header">
+        <label for="cmd-input" id="cmd-modal-title" class="sr-only">Quick navigation search</label>
+        <input type="text" id="cmd-input" class="cmd-input" placeholder="Jump to section, launch live demo, or open link..." autocomplete="off">
+        <button type="button" id="cmd-close-btn" class="cmd-esc-btn" aria-label="Close palette">ESC</button>
+      </div>
+      <ul id="cmd-results" class="cmd-results" role="listbox"></ul>
+      <div class="cmd-footer">
+        <span>↑↓ Navigate</span>
+        <span>↵ Select</span>
+        <span>ESC Close</span>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>
