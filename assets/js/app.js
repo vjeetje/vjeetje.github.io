@@ -199,7 +199,19 @@ function renderEducationAndCerts() {
     EDUCATION.forEach((edu) => {
       const card = el('div', 'edu-card');
       const top = el('div', 'edu-top');
-      top.appendChild(el('span', 'edu-school', edu.school));
+      const schoolWrap = el('span', 'edu-school-wrap');
+      if (edu.icon) {
+        const logo = document.createElement('img');
+        logo.src = edu.icon;
+        logo.alt = edu.alt || '';
+        logo.className = 'edu-logo';
+        logo.width = 26;
+        logo.height = 26;
+        logo.loading = 'lazy';
+        schoolWrap.appendChild(logo);
+      }
+      schoolWrap.appendChild(el('span', 'edu-school', edu.school));
+      top.appendChild(schoolWrap);
       top.appendChild(el('span', 'edu-year', edu.year));
       card.appendChild(top);
       card.appendChild(el('div', 'edu-degree', edu.degree));

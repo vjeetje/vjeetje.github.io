@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Ghent University">
+  <rect x="3" y="3" width="42" height="42" rx="11" fill="#1E64C8" stroke="#FFD200" stroke-width="2"/>
+  <polygon points="24,10 38,17.5 10,17.5" fill="#FFD200"/>
+  <rect x="11" y="19" width="26" height="2.2" fill="#ffffff"/>
+  <rect x="13.5" y="22.5" width="3" height="10.5" rx="0.8" fill="#ffffff"/>
+  <rect x="19.5" y="22.5" width="3" height="10.5" rx="0.8" fill="#ffffff"/>
+  <rect x="25.5" y="22.5" width="3" height="10.5" rx="0.8" fill="#ffffff"/>
+  <rect x="31.5" y="22.5" width="3" height="10.5" rx="0.8" fill="#ffffff"/>
+  <rect x="10" y="34.5" width="28" height="3" rx="1" fill="#FFD200"/>
+</svg>

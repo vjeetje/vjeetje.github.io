@@ -1651,9 +1651,23 @@ code {
 
 .edu-top {
   display: flex;
+  align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 4px;
+  margin-bottom: 6px;
+}
+
+.edu-school-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.edu-logo {
+  display: block;
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
 }
 
 .edu-school {

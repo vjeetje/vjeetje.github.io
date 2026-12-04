@@ -175,24 +175,32 @@ export const SKILL_GROUPS = [
 export const EDUCATION = [
   {
     school: '🇧🇪 KU Leuven',
+    icon: './assets/images/logo_kuleuven.svg',
+    alt: 'KU Leuven',
     year: '2015',
     degree: 'Master after Master’s Degree — Artificial Intelligence',
     thesis: 'Thesis: "CSI Leuven: Bloodstain Pattern Analysis"',
   },
   {
     school: '🇧🇪 KU Leuven',
+    icon: './assets/images/logo_kuleuven.svg',
+    alt: 'KU Leuven',
     year: '2014',
     degree: 'Master of Science — Computer Science (Artificial Intelligence)',
     thesis: 'Thesis: "iMauve: Incrementeel leren van lineaire modelbomen"',
   },
   {
     school: '🇧🇪 Ghent University',
+    icon: './assets/images/logo_ugent.svg',
+    alt: 'Ghent University',
     year: '2012',
     degree: 'Bachelor of Science in Engineering — Electrical & Electronics Engineering',
     thesis: '',
   },
   {
     school: '🇧🇪 Ghent University',
+    icon: './assets/images/logo_ugent.svg',
+    alt: 'Ghent University',
     year: '2011',
     degree: 'Bachelor of Science in Engineering — Computer Science',
     thesis: '',
