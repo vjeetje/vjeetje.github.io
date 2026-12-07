@@ -2107,6 +2107,15 @@ main,
    Responsive Breakpoints
    ========================================================================== */
 
+@media (max-width: 1280px) {
+  /* Side margin glows and constellation canvas only belong in wide desktop gutters;
+     on phones/tablets/small screens they overlap content and wash out text contrast. */
+  .ambient-margin-canvas,
+  .ambient-side-glows {
+    display: none;
+  }
+}
+
 @media (max-width: 1140px) {
   .hero-metrics {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2125,6 +2134,10 @@ main,
 }
 
 @media (max-width: 760px) {
+  body {
+    background: var(--bg);
+  }
+
   .container {
     padding: 0 18px;
   }
@@ -2135,9 +2148,7 @@ main,
   }
 
   .hero-vignette {
-    background:
-      radial-gradient(ellipse 90% 45% at 50% 0%, rgba(56, 189, 248, 0.1), transparent 65%),
-      linear-gradient(180deg, #070b14 0%, #070b14 100%);
+    background: var(--bg);
   }
 
   .site-header {
@@ -2212,6 +2223,7 @@ main,
   }
 
   .hero-portrait-name,
+  .hero-portrait-role,
   .hero-portrait-loc {
     white-space: normal;
   }

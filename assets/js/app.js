@@ -487,9 +487,23 @@ function initAmbientMarginCanvas() {
   let w = 0;
   let h = 0;
   let dpr = 1;
+  let rafId = null;
   const nodes = [];
 
+  function isNarrowViewport() {
+    return window.innerWidth <= 1280;
+  }
+
   function resize() {
+    if (isNarrowViewport()) {
+      if (rafId !== null) {
+        window.cancelAnimationFrame(rafId);
+        rafId = null;
+      }
+      nodes.length = 0;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      return;
+    }
     dpr = Math.min(window.devicePixelRatio || 1, 2);
     w = window.innerWidth;
     h = window.innerHeight;
@@ -514,12 +528,14 @@ function initAmbientMarginCanvas() {
         depth: 0.12 + Math.random() * 0.22,
       });
     }
+    if (rafId === null) {
+      rafId = window.requestAnimationFrame(drawFrame);
+    }
   }
 
-  resize();
-  window.addEventListener('resize', resize, { passive: true });
-
   function drawFrame() {
+    rafId = null;
+    if (isNarrowViewport()) return;
     ctx.clearRect(0, 0, w, h);
     const sy = window.scrollY || 0;
     for (let i = 0; i < nodes.length; i++) {
@@ -557,10 +573,13 @@ function initAmbientMarginCanvas() {
       ctx.arc(a.x, a._dy, a.r, 0, Math.PI * 2);
       ctx.fill();
     }
-    window.requestAnimationFrame(drawFrame);
+    if (!isNarrowViewport()) {
+      rafId = window.requestAnimationFrame(drawFrame);
+    }
   }
 
-  window.requestAnimationFrame(drawFrame);
+  resize();
+  window.addEventListener('resize', resize, { passive: true });
 }
 
 function init() {
