@@ -14,9 +14,22 @@ export function initHeroCanvas(canvas) {
   let height = 0;
   let dpr = Math.min(window.devicePixelRatio || 1, 2);
   let nodes = [];
+  let rafId = null;
   const pointer = { x: -9999, y: -9999, active: false };
 
+  function isMobileViewport() {
+    return window.matchMedia('(max-width: 760px)').matches;
+  }
+
   function resize() {
+    if (isMobileViewport()) {
+      if (rafId !== null) {
+        window.cancelAnimationFrame(rafId);
+        rafId = null;
+      }
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      return;
+    }
     const rect = canvas.getBoundingClientRect();
     width = Math.max(320, rect.width);
     height = Math.max(320, rect.height);
@@ -34,9 +47,14 @@ export function initHeroCanvas(canvas) {
       r: i % 7 === 0 ? 2.6 : 1.5,
       accent: i % 5 === 0,
     }));
+    if (!REDUCED_MOTION && rafId === null) {
+      rafId = window.requestAnimationFrame(drawFrame);
+    }
   }
 
   function drawFrame() {
+    rafId = null;
+    if (isMobileViewport()) return;
     ctx.clearRect(0, 0, width, height);
 
     // Subtle architectural coordinate grid
@@ -110,8 +128,8 @@ export function initHeroCanvas(canvas) {
       ctx.fill();
     }
 
-    if (!REDUCED_MOTION) {
-      window.requestAnimationFrame(drawFrame);
+    if (!REDUCED_MOTION && !isMobileViewport()) {
+      rafId = window.requestAnimationFrame(drawFrame);
     }
   }
 
