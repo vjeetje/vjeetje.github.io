@@ -2174,6 +2174,48 @@ main,
     padding: calc(var(--header-h) + 28px) 0 52px;
   }
 
+  .hero-main-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .hero-portrait-wrap {
+    width: 100%;
+    max-width: 100%;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .hero-portrait-stage {
+    padding: 8px;
+    animation: none;
+  }
+
+  .hero-portrait-orbit {
+    animation: none;
+  }
+
+  .hero-portrait-ring {
+    width: 84px;
+    height: 84px;
+  }
+
+  .hero-portrait-meta {
+    min-width: 0;
+    flex: 1 1 auto;
+    max-width: 100%;
+    padding: 8px 14px;
+    background: #0e1628;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    text-align: left;
+  }
+
+  .hero-portrait-name,
+  .hero-portrait-loc {
+    white-space: normal;
+  }
+
   .status-pill {
     font-size: 0.74rem;
     line-height: 1.4;
